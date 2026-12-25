@@ -1,0 +1,40 @@
+[project]
+name = "eligible-roles"
+version = "0.1.0"
+description = "Finds live job postings and tells you which ones you can actually apply to, with the sentence that proves it."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["httpx>=0.27", "pydantic>=2.7", "pyyaml>=6"]
+
+[project.optional-dependencies]
+api = ["anthropic>=1.0"]
+
+[project.scripts]
+eligible = "eligible_roles.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11", "types-PyYAML"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eligible_roles"]
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "RUF001"]  # the formatter owns line length; quotes in postings are curly
+
+[tool.mypy]
+strict = true
+files = ["src"]
+[[tool.mypy.overrides]]
+module = "anthropic.*"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

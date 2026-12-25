@@ -1,0 +1,22 @@
+# Copy to private/profile.yaml and edit. The private folder is ignored by git.
+seeking: internship            # internship, new_grad or experienced
+country: IN                    # where you live, as a two-letter code
+authorized_in: [IN]            # countries where you can work without a new visa
+citizen_of: [IN]
+level: bachelor                # bachelor, master or phd: what you are studying for, or hold
+school: [NIT Trichy, NITT]      # your university, every way it is written
+field: Mechanical Engineering
+field_aliases: [engineering, stem]   # broader names for your field that you honestly fit
+graduates: 2028-05
+experience_years: 0
+available_from: 2027-05-15
+available_until: 2027-07-31    # leave out if you have no end date
+languages: [English, Hindi]
+# gpa: 8.2                     # optional; without it, grade cut-offs become a question
+# gpa_scale: 10
+title_include: [software, data, machine learning, robotics, research]
+title_exclude: [marketing, sales, phd]
+skip_companies: []
+facts:                         # what you have really done; nothing else is ever claimed for you
+  - {id: rover, text: "Built the navigation stack for the college rover team in Python and ROS 2; it finished 3 of 4 autonomous runs at the 2026 event."}
+  - {id: sensors, text: "Wrote a data pipeline in SQL and pandas for 40 lab temperature sensors, with alerts for bad readings."}

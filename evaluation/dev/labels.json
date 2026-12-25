@@ -1,0 +1,1655 @@
+[
+ {
+  "uid": "greenhouse:cloudflare:8274790",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Human-Computer Interaction",
+     "Business",
+     "Engineering"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 12
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-09"
+   }
+  },
+  "also_ok": {
+   "degree": [
+    null
+   ],
+   "field": [
+    null
+   ]
+  },
+  "note": "Degree sits under 'Desirable'. Export-licence text is not a visa policy.",
+  "posting": {
+   "uid": "greenhouse:cloudflare:8274790",
+   "source": "greenhouse",
+   "board": "cloudflare",
+   "company": "Cloudflare",
+   "title": "Product Manager Intern (2027) - Austin, TX",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790",
+   "locations": [
+    "In-Office"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-10-29",
+   "deadline": null
+  },
+  "sha256": "4e8e10df55b8587c8f80014871404a777327cf5bb97e6fb69ff402bbd08c6529"
+ },
+ {
+  "uid": "workable:bask-health-1:69C7B282BF",
+  "labels": {
+   "remote": {
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "workable:bask-health-1:69C7B282BF",
+   "source": "workable",
+   "board": "bask-health-1",
+   "company": "Bask Health",
+   "title": "Product Operations Intern",
+   "url": "https://apply.workable.com/j/69C7B282BF",
+   "locations": [
+    "United States"
+   ],
+   "remote": true,
+   "employment_type": "Full-time",
+   "posted": "2026-11-11",
+   "deadline": null
+  },
+  "sha256": "7725b26bcf9bbe7d3b39027360b7dec923a8475b143fa15b372fd6ba91eb42f1"
+ },
+ {
+  "uid": "ashby:hubs.is:00dc1010-f699-4f43-822b-fdfa57a0da8a",
+  "labels": {
+   "remote": {
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  "also_ok": {
+   "field": [
+    {
+     "names": [
+      "product",
+      "analytical",
+      "technical"
+     ],
+     "allows_related": true
+    }
+   ]
+  },
+  "note": "Says FALL with no year.",
+  "posting": {
+   "uid": "ashby:hubs.is:00dc1010-f699-4f43-822b-fdfa57a0da8a",
+   "source": "ashby",
+   "board": "hubs.is",
+   "company": "Hubs.Is",
+   "title": "Product Intern",
+   "url": "https://jobs.ashbyhq.com/Hubs.is/00dc1010-f699-4f43-822b-fdfa57a0da8a",
+   "locations": [
+    "Remote, US, United States of America"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-07-12",
+   "deadline": null
+  },
+  "sha256": "eb768d2ff2bb8887098db9d7e868af55455279dde9045b9990e676dcaabb9068"
+ },
+ {
+  "uid": "ashby:rivianvw.tech:cb3559f0-2514-45f1-8d36-a11fa1dded0c",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-06"
+   },
+   "school": {
+    "names": [],
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  "also_ok": {
+   "duration": [
+    {
+     "min_weeks": 12
+    }
+   ]
+  },
+  "note": "Two fixed terms of about 12 weeks. Field is only preferred.",
+  "posting": {
+   "uid": "ashby:rivianvw.tech:cb3559f0-2514-45f1-8d36-a11fa1dded0c",
+   "source": "ashby",
+   "board": "rivianvw.tech",
+   "company": "Rivianvw.Tech",
+   "title": "Software Engineering Intern - Vehicle Controls (Summer 2027)",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c",
+   "locations": [
+    "Palo Alto, California, United States",
+    "Irvine, California"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-10-22",
+   "deadline": null
+  },
+  "sha256": "acdb91ee5f22cc109811af6083b50d4ad82662bfb6cd37c039d62b86c3d4118b"
+ },
+ {
+  "uid": "workable:bask-health-1:9C2964C7CD",
+  "labels": {
+   "remote": {
+    "countries": [
+     "EG"
+    ]
+   }
+  },
+  "also_ok": {
+   "field": [
+    {
+     "names": [
+      "computer science",
+      "software engineering",
+      "web development"
+     ],
+     "allows_related": true
+    }
+   ]
+  },
+  "note": "Bootcamp or self-taught is accepted, so no degree or field is required.",
+  "posting": {
+   "uid": "workable:bask-health-1:9C2964C7CD",
+   "source": "workable",
+   "board": "bask-health-1",
+   "company": "Bask Health",
+   "title": "Frontend Engineering Intern",
+   "url": "https://apply.workable.com/j/9C2964C7CD",
+   "locations": [
+    "Egypt"
+   ],
+   "remote": true,
+   "employment_type": "Full-time",
+   "posted": "2026-11-12",
+   "deadline": null
+  },
+  "sha256": "b8a687cddf7463dbfba70390e1088d81406d9dde50a6cc2680e645d37b75cf16"
+ },
+ {
+  "uid": "ashby:qumulo:43855947-3a85-4d1c-8b8e-e0c0ddcaf183",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2026-12",
+    "latest": "2027-07"
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "also_ok": {
+   "degree": [
+    null
+   ],
+   "field": [
+    {
+     "names": [
+      "Computer Science",
+      "Computer Engineering"
+     ],
+     "allows_related": false
+    },
+    null
+   ]
+  },
+  "note": "'or equivalent experience'",
+  "posting": {
+   "uid": "ashby:qumulo:43855947-3a85-4d1c-8b8e-e0c0ddcaf183",
+   "source": "ashby",
+   "board": "qumulo",
+   "company": "Qumulo",
+   "title": "Software Development Engineer (Seattle) - Internship 2027",
+   "url": "https://jobs.ashbyhq.com/qumulo/43855947-3a85-4d1c-8b8e-e0c0ddcaf183",
+   "locations": [
+    "Seattle (hybrid), United States"
+   ],
+   "remote": false,
+   "employment_type": "FullTime",
+   "posted": "2026-09-21",
+   "deadline": null
+  },
+  "sha256": "8a8e628fb4820c009fbe5b42abaa33033d4e68285e5213e4ca367e43f3c3cc31"
+ },
+ {
+  "uid": "ashby:skydio:8a237302-3fe8-4403-b32b-7690f333ba52",
+  "labels": {
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {
+   "degree": [
+    {
+     "levels": [
+      "bachelor",
+      "master"
+     ]
+    }
+   ]
+  },
+  "note": "'An ideal intern candidate is a senior, or MS-level' is not a requirement.",
+  "posting": {
+   "uid": "ashby:skydio:8a237302-3fe8-4403-b32b-7690f333ba52",
+   "source": "ashby",
+   "board": "skydio",
+   "company": "Skydio",
+   "title": "Mobile Software Engineer Intern - Summer 2027",
+   "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
+   "locations": [
+    "San Mateo, California, United States"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-10-20",
+   "deadline": null
+  },
+  "sha256": "de5addff17cc61aa722e5b9744dcf36e6e3d2de6de81713fcd526a93bd3c5a3f"
+ },
+ {
+  "uid": "himalayas:IN:python-developer-intern",
+  "labels": {
+   "remote": {
+    "countries": [
+     "IN"
+    ]
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "himalayas:IN:python-developer-intern",
+   "source": "himalayas",
+   "board": "Intern/IN",
+   "company": "Cirqllabs",
+   "title": "Python Developer Intern",
+   "url": "https://himalayas.app/companies/cirqllabs/jobs/python-developer-intern?utm_source=api",
+   "locations": [
+    "India"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-12-13",
+   "deadline": "2027-02-11"
+  },
+  "sha256": "ca9feab418b5802d5666982a66380f49e345a90b3c1c117cdb5319add74a804e"
+ },
+ {
+  "uid": "ashby:hex:45022740-b0ca-4a54-a98b-b90f9b4a9a30",
+  "labels": {
+   "graduation": {
+    "earliest": "2027-12",
+    "latest": "2028-12"
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Engineering"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {},
+  "note": "'This summer' has no year.",
+  "posting": {
+   "uid": "ashby:hex:45022740-b0ca-4a54-a98b-b90f9b4a9a30",
+   "source": "ashby",
+   "board": "hex",
+   "company": "Hex",
+   "title": "Product Engineer Intern",
+   "url": "https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30",
+   "locations": [
+    "San Francisco, United States"
+   ],
+   "remote": false,
+   "employment_type": "FullTime",
+   "posted": "2026-09-09",
+   "deadline": null
+  },
+  "sha256": "98f5adb31ba3c718c8000d71bdb24d8a5f1319ab31bf519ac4b56a5ec88c2e85"
+ },
+ {
+  "uid": "ashby:veeda-ai:84dfad5c-d790-4c4a-9411-40b676b1abbb",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Engineering"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {
+   "degree": [
+    null,
+    {
+     "levels": [
+      "bachelor"
+     ]
+    }
+   ],
+   "field": [
+    null
+   ]
+  },
+  "note": "'or equivalent hands-on experience'",
+  "posting": {
+   "uid": "ashby:veeda-ai:84dfad5c-d790-4c4a-9411-40b676b1abbb",
+   "source": "ashby",
+   "board": "veeda-ai",
+   "company": "Veeda Ai",
+   "title": "Internship - Software Engineering",
+   "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb",
+   "locations": [
+    "Toronto, Canada"
+   ],
+   "remote": false,
+   "employment_type": "PartTime",
+   "posted": "2026-10-22",
+   "deadline": null
+  },
+  "sha256": "4bb68a3ee1d5bed071eca115eba17d28277939ef3be9fa158810b2e9f5712934"
+ },
+ {
+  "uid": "himalayas:IN:data-entry-intern",
+  "labels": {
+   "remote": {
+    "countries": [
+     "IN"
+    ]
+   },
+   "duration": {
+    "min_weeks": 13
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "himalayas:IN:data-entry-intern",
+   "source": "himalayas",
+   "board": "Intern/IN",
+   "company": "Weekday",
+   "title": "Data Entry Intern",
+   "url": "https://himalayas.app/companies/weekday/jobs/data-entry-intern?utm_source=api",
+   "locations": [
+    "India"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-12-06",
+   "deadline": "2027-02-04"
+  },
+  "sha256": "ada97c20a80dc941832f2bd79b6e2b722a49fe8617323eb6dae07ccd1531fe18"
+ },
+ {
+  "uid": "ashby:rivianvw.tech:c8cc0294-fc17-425a-895e-230f74a7880c",
+  "labels": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Software Engineering"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-04",
+    "latest": "2027-04"
+   },
+   "duration": {
+    "min_weeks": 26
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "ashby:rivianvw.tech:c8cc0294-fc17-425a-895e-230f74a7880c",
+   "source": "ashby",
+   "board": "rivianvw.tech",
+   "company": "Rivianvw.Tech",
+   "title": "Software Engineering Intern – Build & Developer Infrastructure (April - September 2027)",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/c8cc0294-fc17-425a-895e-230f74a7880c",
+   "locations": [
+    "Berlin, Germany"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-12-16",
+   "deadline": null
+  },
+  "sha256": "32454f99b20a98a457ed96bbf29c3fa95c42d39334782d396bf3186ecd01e735"
+ },
+ {
+  "uid": "himalayas:IN:product-design-intern",
+  "labels": {
+   "remote": {
+    "countries": []
+   },
+   "duration": {
+    "min_weeks": 13
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "himalayas:IN:product-design-intern",
+   "source": "himalayas",
+   "board": "Intern/IN",
+   "company": "CirroCraft",
+   "title": "Product Design Intern",
+   "url": "https://himalayas.app/companies/cirrocraft/jobs/product-design-intern?utm_source=api",
+   "locations": [
+    "Worldwide"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-12-14",
+   "deadline": "2027-02-12"
+  },
+  "sha256": "cc88344783ace7c29ef673fd92fc3307cf822780ca465152dbaec10b840581d3"
+ },
+ {
+  "uid": "ashby:NPX:048ca8da-bfb9-4454-8147-ac9497629634",
+  "labels": {},
+  "also_ok": {},
+  "note": "Says there is no immediate opening.",
+  "posting": {
+   "uid": "ashby:NPX:048ca8da-bfb9-4454-8147-ac9497629634",
+   "source": "ashby",
+   "board": "NPX",
+   "company": "Npx",
+   "title": "Software Developer Intern (Coming Soon!)",
+   "url": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634",
+   "locations": [
+    "Ontario"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-12-17",
+   "deadline": null
+  },
+  "sha256": "f1b85e755953d4e23bc41b32ec035810439eab208dbe8abecb4f2c6234da0836"
+ },
+ {
+  "uid": "greenhouse:quberesearchandtechnologies:8785833002",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Data Science",
+     "Statistics",
+     "Mathematics",
+     "Physics",
+     "Engineering"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 17
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-12"
+   },
+   "language": {
+    "required": [
+     "English"
+    ]
+   }
+  },
+  "also_ok": {
+   "degree": [
+    {
+     "levels": [
+      "master",
+      "phd"
+     ]
+    }
+   ],
+   "start": [
+    {
+     "earliest": "2027-01",
+     "latest": null
+    }
+   ]
+  },
+  "note": "Header says bachelor's to PhD; the skills list says 'advanced degree'.",
+  "posting": {
+   "uid": "greenhouse:quberesearchandtechnologies:8785833002",
+   "source": "greenhouse",
+   "board": "quberesearchandtechnologies",
+   "company": "Qube Research & Technologies",
+   "title": "2027 - Internship, Quantitative Research and Trading",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002",
+   "locations": [
+    "Aarhus, Budapest, Dubai, London, Paris, Zurich"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-08",
+   "deadline": null
+  },
+  "sha256": "d31633f724a1f2f08533dd55e0209979593cdc7883c44d5a78816c66b60a3d59"
+ },
+ {
+  "uid": "greenhouse:stripe:8130807",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "computer science",
+     "math"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:stripe:8130807",
+   "source": "greenhouse",
+   "board": "stripe",
+   "company": "Stripe",
+   "title": "Software Engineer, Intern",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130807",
+   "locations": [
+    "Bucharest"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-08-31",
+   "deadline": null
+  },
+  "sha256": "4bdad22a174df3db753fb7a3c58b80253734e4200ab7304d181920732931c3fe"
+ },
+ {
+  "uid": "greenhouse:quberesearchandtechnologies:8773084002",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "STEM",
+     "Computer Science",
+     "Physics",
+     "Mathematics",
+     "Engineering"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 13
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-12"
+   }
+  },
+  "also_ok": {
+   "start": [
+    {
+     "earliest": "2027-01",
+     "latest": null
+    }
+   ]
+  },
+  "note": "Also asks for a UK 2:1, which has no number in the text.",
+  "posting": {
+   "uid": "greenhouse:quberesearchandtechnologies:8773084002",
+   "source": "greenhouse",
+   "board": "quberesearchandtechnologies",
+   "company": "Qube Research & Technologies",
+   "title": "2027 - Internship, Software Engineering and Quantitative Development",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002",
+   "locations": [
+    "London, Paris, Wrocław, Zurich, Dubai, Amsterdam"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-08",
+   "deadline": null
+  },
+  "sha256": "d70bec3fcb435245eab4b730905326b546b0db115a60fadcc6d25897b370ea0e"
+ },
+ {
+  "uid": "ashby:keyrock:99a38fdd-4250-42b9-a92b-5c0f48d563fd",
+  "labels": {
+   "field": {
+    "names": [
+     "Computer Science",
+     "Mathematics",
+     "Physics",
+     "Engineering",
+     "Quantitative Finance"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 26
+   },
+   "start": {
+    "earliest": "2027-03",
+    "latest": "2027-03"
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "ashby:keyrock:99a38fdd-4250-42b9-a92b-5c0f48d563fd",
+   "source": "ashby",
+   "board": "keyrock",
+   "company": "Keyrock",
+   "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - London",
+   "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
+   "locations": [
+    "London, United Kingdom",
+    "London",
+    "London OR Brussels"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-12-06",
+   "deadline": null
+  },
+  "sha256": "1f71fe776929151c54a1532a5068ac7d641b5b230a8da009eec1329614328b8b"
+ },
+ {
+  "uid": "greenhouse:dvtrading:4719135005",
+  "labels": {
+   "graduation": {
+    "earliest": "2027-05",
+    "latest": "2028-08"
+   },
+   "field": {
+    "names": [
+     "Mathematics",
+     "Statistics",
+     "Economics",
+     "Computer Science",
+     "Engineering"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {
+   "graduation": [
+    {
+     "earliest": null,
+     "latest": "2028-08"
+    }
+   ]
+  },
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:dvtrading:4719135005",
+   "source": "greenhouse",
+   "board": "dvtrading",
+   "company": "DV Trading",
+   "title": "Trading Intern - Summer 2027 (DV Commodities)",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719135005",
+   "locations": [
+    "London"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-08-12",
+   "deadline": null
+  },
+  "sha256": "74fb50499e334343c29464e23ec2076d32e49597df992b9d7192b436e2f7ecd5"
+ },
+ {
+  "uid": "lever:matchgroup:ea935282-60f4-4fbf-a955-32002ccc74e1",
+  "labels": {},
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "lever:matchgroup:ea935282-60f4-4fbf-a955-32002ccc74e1",
+   "source": "lever",
+   "board": "matchgroup",
+   "company": "Matchgroup",
+   "title": "Product Internship",
+   "url": "https://jobs.lever.co/matchgroup/ea935282-60f4-4fbf-a955-32002ccc74e1",
+   "locations": [
+    "Ghent, Belgium"
+   ],
+   "remote": false,
+   "employment_type": "Internship",
+   "posted": "2026-10-28",
+   "deadline": null
+  },
+  "sha256": "91a85226796c430b9c36e9e2691fc794e8097d27d917f7499c4f47ce4fe6ec7c"
+ },
+ {
+  "uid": "greenhouse:asteraearlycareer2027:4739756005",
+  "labels": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Electrical Engineering"
+    ],
+    "allows_related": false
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:asteraearlycareer2027:4739756005",
+   "source": "greenhouse",
+   "board": "asteraearlycareer2027",
+   "company": "Astera Labs Early Career - North America 2027",
+   "title": "Analog Mixed Signal Engineer Intern (Toronto)",
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739756005",
+   "locations": [
+    "Toronto, Canada"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-10-12",
+   "deadline": null
+  },
+  "sha256": "e850e182c398a9dfc5aeb26c205b814861088a0163a3335cc76e212c993b1da7"
+ },
+ {
+  "uid": "lever:parallelwireless:d30be600-d1cd-4579-9875-ac70c72a4426",
+  "labels": {
+   "duration": {
+    "min_weeks": 52
+   },
+   "start": {
+    "earliest": "2027-07",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "lever:parallelwireless:d30be600-d1cd-4579-9875-ac70c72a4426",
+   "source": "lever",
+   "board": "parallelwireless",
+   "company": "Parallelwireless",
+   "title": "PHY SW Engineer - 12 Month Internship (July 2027)",
+   "url": "https://jobs.lever.co/parallelwireless/d30be600-d1cd-4579-9875-ac70c72a4426",
+   "locations": [
+    "Bristol"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-10-13",
+   "deadline": null
+  },
+  "sha256": "1d2936e1ca9d88c37014df9bad9d1fe4ab8899a8213e94d38878075e44bbaf8a"
+ },
+ {
+  "uid": "greenhouse:axon:7779874003",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Electrical Engineering",
+     "Communications Engineering",
+     "Computer Science"
+    ],
+    "allows_related": true
+   },
+   "language": {
+    "required": [
+     "English"
+    ]
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:axon:7779874003",
+   "source": "greenhouse",
+   "board": "axon",
+   "company": "Axon",
+   "title": "DSP Engineer - Werkstudent",
+   "url": "https://job-boards.greenhouse.io/axon/jobs/7779874003",
+   "locations": [
+    "Kassel, Hesse, Germany"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-06-22",
+   "deadline": null
+  },
+  "sha256": "fad24602d31ef54f1a5adf3609ad05c2c258987234f5965b26ee3de7d6e9c188"
+ },
+ {
+  "uid": "greenhouse:flowtraders:8102618",
+  "labels": {
+   "graduation": {
+    "earliest": "2027-08",
+    "latest": "2028-12"
+   },
+   "field": {
+    "names": [
+     "Finance",
+     "Science",
+     "Technology",
+     "Engineering",
+     "Mathematics",
+     "Statistics",
+     "Economics"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 6
+   },
+   "start": {
+    "earliest": "2027-06",
+    "latest": "2027-12"
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:flowtraders:8102618",
+   "source": "greenhouse",
+   "board": "flowtraders",
+   "company": "Flow Traders",
+   "title": "Trading Intern",
+   "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8102618",
+   "locations": [
+    "Hong Kong"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-08-04",
+   "deadline": null
+  },
+  "sha256": "319b3c79ba1e9b4e1207b86be168d84dcd75c81eb3beff92943234423f63d252"
+ },
+ {
+  "uid": "greenhouse:quberesearchandtechnologies:8749918002",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "STEM",
+     "Computer Science",
+     "Information Technology",
+     "Networks"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 13
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-12"
+   }
+  },
+  "also_ok": {
+   "start": [
+    {
+     "earliest": "2027-01",
+     "latest": null
+    }
+   ]
+  },
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:quberesearchandtechnologies:8749918002",
+   "source": "greenhouse",
+   "board": "quberesearchandtechnologies",
+   "company": "Qube Research & Technologies",
+   "title": "2027 – Internship, Infrastructure Engineering",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749918002",
+   "locations": [
+    "Hong Kong, Singapore, Shanghai"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-08-26",
+   "deadline": null
+  },
+  "sha256": "6b4d5eaaa19129d03754d6a229f46881061985550e225316004302026cb1ca55"
+ },
+ {
+  "uid": "greenhouse:optiverus:8713409002",
+  "labels": {
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 10
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-12"
+   }
+  },
+  "also_ok": {
+   "start": [
+    {
+     "earliest": "2027-01",
+     "latest": null
+    }
+   ]
+  },
+  "note": "Applicants based in India are sent to campus placements instead.",
+  "posting": {
+   "uid": "greenhouse:optiverus:8713409002",
+   "source": "greenhouse",
+   "board": "optiverus",
+   "company": "Optiver",
+   "title": "Software Engineer Internship (2027 Start)",
+   "url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
+   "locations": [
+    "Amsterdam, North Holland, Netherlands"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-08-17",
+   "deadline": null
+  },
+  "sha256": "7390ee24061ce6b8b64f5780e9da0134f45f4146da294152b3d1556dc01a77e4"
+ },
+ {
+  "uid": "greenhouse:squarepointcapital:8045124",
+  "labels": {
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer/Electrical Engineering",
+     "Mathematics"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 12
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-12"
+   }
+  },
+  "also_ok": {
+   "start": [
+    null,
+    {
+     "earliest": "2027-01",
+     "latest": null
+    }
+   ]
+  },
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:squarepointcapital:8045124",
+   "source": "greenhouse",
+   "board": "squarepointcapital",
+   "company": "Squarepoint Capital",
+   "title": "Intern Software Developer - Warsaw 2027",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=8045124&gh_jid=8045124",
+   "locations": [
+    "Warsaw"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-10-06",
+   "deadline": null
+  },
+  "sha256": "3e7b8b5d5a0e66beef3b1070bc12272983950b64b7e1b7f12b8038f386a5d51d"
+ },
+ {
+  "uid": "ashby:relling:7bd1608d-00e2-432a-b2ff-99ce92c13cf3",
+  "labels": {
+   "duration": {
+    "min_weeks": 13
+   }
+  },
+  "also_ok": {},
+  "note": "'a relevant degree or equivalent practical training'",
+  "posting": {
+   "uid": "ashby:relling:7bd1608d-00e2-432a-b2ff-99ce92c13cf3",
+   "source": "ashby",
+   "board": "relling",
+   "company": "Relling",
+   "title": "Controls Engineering Intern",
+   "url": "https://jobs.ashbyhq.com/Relling/7bd1608d-00e2-432a-b2ff-99ce92c13cf3",
+   "locations": [
+    "San Francisco, United States"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-10-02",
+   "deadline": null
+  },
+  "sha256": "eee164ea91ae2eb96413b8038c3a80615fa18bf18b9eb32a273fde4e10cee8f2"
+ },
+ {
+  "uid": "greenhouse:idmeuniversityrecruiting:8041991003",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Software Engineering",
+     "Data Science",
+     "Data Analytics",
+     "Statistics",
+     "Math"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:idmeuniversityrecruiting:8041991003",
+   "source": "greenhouse",
+   "board": "idmeuniversityrecruiting",
+   "company": "IDMe University Recruiting",
+   "title": "Summer Intern 2027 - Analytics Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8041991003",
+   "locations": [
+    "Mountain View, CA "
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-10-23",
+   "deadline": null
+  },
+  "sha256": "52ecb655f8db88cd978a6edb56e3641086e83f0b1919f5c9ba92d24ef785b29d"
+ },
+ {
+  "uid": "lever:questanalytics:8e5758b7-6945-4c22-9f89-3d029ca9716f",
+  "labels": {
+   "field": {
+    "names": [
+     "Computer Science",
+     "IT"
+    ],
+    "allows_related": true
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {
+   "degree": [
+    {
+     "levels": [
+      "bachelor",
+      "master"
+     ]
+    }
+   ]
+  },
+  "note": "'ideal for' bachelor's or master's",
+  "posting": {
+   "uid": "lever:questanalytics:8e5758b7-6945-4c22-9f89-3d029ca9716f",
+   "source": "lever",
+   "board": "questanalytics",
+   "company": "Questanalytics",
+   "title": "Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City",
+   "url": "https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-10-15",
+   "deadline": null
+  },
+  "sha256": "0eee5dbbdce6b72a0514d4608fd348def79554f83e9be84065e82321a189c6f1"
+ },
+ {
+  "uid": "ashby:Sierra:ef896ee9-e903-4a1f-84c2-537373cb9081",
+  "labels": {
+   "degree": {
+    "levels": [
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "computer science",
+     "machine learning"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "ashby:Sierra:ef896ee9-e903-4a1f-84c2-537373cb9081",
+   "source": "ashby",
+   "board": "Sierra",
+   "company": "Sierra",
+   "title": "Research Intern",
+   "url": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081",
+   "locations": [
+    "San Francisco, CA, United States"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-10-31",
+   "deadline": null
+  },
+  "sha256": "f6d036dcc8135225bd665554bba95838e1284dbfdb542531727ffc7eca97e3a0"
+ },
+ {
+  "uid": "greenhouse:samsungresearchamericainternship:8983802002",
+  "labels": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science"
+    ],
+    "allows_related": false
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:samsungresearchamericainternship:8983802002",
+   "source": "greenhouse",
+   "board": "samsungresearchamericainternship",
+   "company": "Samsung Research America Internship",
+   "title": "2027 Summer Intern, Speech Research (ASR Interpretability)",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002",
+   "locations": [
+    "665 Clyde Avenue, Mountain View,  CA, USA"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-16",
+   "deadline": null
+  },
+  "sha256": "850db549c6039d36f930da66eff138f98eca2882e30b2b0ac822a2d04f99491d"
+ },
+ {
+  "uid": "ashby:regent:2b98602b-2060-45c7-a916-ae7ca9656fd3",
+  "labels": {},
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "ashby:regent:2b98602b-2060-45c7-a916-ae7ca9656fd3",
+   "source": "ashby",
+   "board": "regent",
+   "company": "Regent",
+   "title": "Radar Signal Processing Intern (Summer)",
+   "url": "https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3",
+   "locations": [
+    "North Kingstown, Rhode Island, USA, United States"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-11-11",
+   "deadline": null
+  },
+  "sha256": "fea448d41214073b00bea48e7e48e5f049fd1c44b6f23594c2380a189796cd2f"
+ },
+ {
+  "uid": "workable:infleqtion:084601DB2C",
+  "labels": {
+   "field": {
+    "names": [
+     "physics",
+     "engineering",
+     "computer science",
+     "mathematics"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 8
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   },
+   "school": {
+    "names": [],
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "workable:infleqtion:084601DB2C",
+   "source": "workable",
+   "board": "infleqtion",
+   "company": "Infleqtion",
+   "title": "Summer 2027 Quantum Physicist Intern",
+   "url": "https://apply.workable.com/j/084601DB2C",
+   "locations": [
+    "Madison, United States"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-15",
+   "deadline": null
+  },
+  "sha256": "ddd8fb3b13596d559d2903cc41f7a264f6b7d0c6a26a1b42a80c3cdfc59707bc"
+ },
+ {
+  "uid": "greenhouse:iconiqhandshake:8394060",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "graduation": {
+    "earliest": "2028-03",
+    "latest": "2028-06"
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {
+   "graduation": [
+    {
+     "earliest": "2028-01",
+     "latest": "2028-06"
+    }
+   ],
+   "start": [
+    {
+     "earliest": "2027-01",
+     "latest": "2027-12"
+    },
+    null
+   ]
+  },
+  "note": "Title says 2027, text says 'this summer'.",
+  "posting": {
+   "uid": "greenhouse:iconiqhandshake:8394060",
+   "source": "greenhouse",
+   "board": "iconiqhandshake",
+   "company": "ICONIQ Handshake",
+   "title": "2027 Engineering Intern",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-11-16",
+   "deadline": null
+  },
+  "sha256": "71a3d4c7925c80740a935c8fef0ec8abc38973efabb7b7ac94e1ed05743949cb"
+ },
+ {
+  "uid": "greenhouse:addepar1:8927543002",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "AI/ML",
+     "Data Science"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 12
+   },
+   "start": {
+    "earliest": "2027-06",
+    "latest": "2027-06"
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:addepar1:8927543002",
+   "source": "greenhouse",
+   "board": "addepar1",
+   "company": "Addepar",
+   "title": "AI Engineering Intern - Summer 2027",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927543002",
+   "locations": [
+    "New York, NY"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-11-10",
+   "deadline": null
+  },
+  "sha256": "f8a3ed83939d9b7f3822b425820a4a1be0a478b1e6b8bfaa6403ed55ed8f57dd"
+ },
+ {
+  "uid": "greenhouse:rocketlab:7990270003",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "engineering",
+     "physics",
+     "math"
+    ],
+    "allows_related": false
+   },
+   "gpa": {
+    "minimum": 3.0,
+    "scale": 4.0
+   },
+   "experience": {
+    "min_years": 0.25
+   },
+   "duration": {
+    "min_weeks": 12
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-06"
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   }
+  },
+  "also_ok": {
+   "experience": [
+    null
+   ],
+   "field": [
+    {
+     "names": [
+      "engineering",
+      "physics",
+      "math"
+     ],
+     "allows_related": true
+    }
+   ]
+  },
+  "note": "Projects count towards the 3 months.",
+  "posting": {
+   "uid": "greenhouse:rocketlab:7990270003",
+   "source": "greenhouse",
+   "board": "rocketlab",
+   "company": "Rocket Lab Corporation",
+   "title": "Systems Engineering Intern Summer 2027",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "locations": [
+    "Tucson, AZ"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-17",
+   "deadline": null
+  },
+  "sha256": "09103b6adc8a89c970d690e1d4c8111c01e1fcba8aebae929194477774444d8d"
+ },
+ {
+  "uid": "greenhouse:arcesiumllc:5262605007",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "Business",
+     "Economics",
+     "Finance",
+     "Engineering"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:arcesiumllc:5262605007",
+   "source": "greenhouse",
+   "board": "arcesiumllc",
+   "company": "Arcesium LLC",
+   "title": "Corporate Strategy Intern",
+   "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5262605007",
+   "locations": [
+    "New York"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-10-13",
+   "deadline": null
+  },
+  "sha256": "25ebf22b625e96cccef988bd8abc3be149e3876e2ab9a914d8e7575afa905e55"
+ },
+ {
+  "uid": "lever:SimbeRobotics:96ee45fb-f094-4751-a43d-3e376f32667f",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Data Science",
+     "Statistics",
+     "Analytics",
+     "Applied Mathematics",
+     "Engineering"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {},
+  "note": "",
+  "posting": {
+   "uid": "lever:SimbeRobotics:96ee45fb-f094-4751-a43d-3e376f32667f",
+   "source": "lever",
+   "board": "SimbeRobotics",
+   "company": "Simberobotics",
+   "title": "Data Analytics & Data Science Intern — Spring & Summer 2027",
+   "url": "https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f",
+   "locations": [
+    "San Francisco Bay Area"
+   ],
+   "remote": false,
+   "employment_type": "Internship",
+   "posted": "2026-10-14",
+   "deadline": null
+  },
+  "sha256": "61fcb1dbb88acbb2120d2f3f049634ed8794def0a7949a57e5b0156293a99f44"
+ },
+ {
+  "uid": "greenhouse:langanengineeringandenvironmentalservicesllc:4403095009",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Civil",
+     "Geotechnical Engineering"
+    ],
+    "allows_related": false
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {},
+  "note": "GPA is only preferred.",
+  "posting": {
+   "uid": "greenhouse:langanengineeringandenvironmentalservicesllc:4403095009",
+   "source": "greenhouse",
+   "board": "langanengineeringandenvironmentalservicesllc",
+   "company": "Langan Engineering & Environmental Services",
+   "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403095009",
+   "locations": [
+    "Cleveland, OH; United States of America"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-15",
+   "deadline": null
+  },
+  "sha256": "d5ebfd8b3be04eb2cc2001de3fd679441731527b7adf77aef71d7ff928076f19"
+ }
+]

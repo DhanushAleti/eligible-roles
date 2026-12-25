@@ -1,0 +1,375 @@
+{
+ "greenhouse:cloudflare:8274790": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "workable:bask-health-1:69C7B282BF": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:hubs.is:00dc1010-f699-4f43-822b-fdfa57a0da8a": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:rivianvw.tech:cb3559f0-2514-45f1-8d36-a11fa1dded0c": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "school": {
+    "names": [],
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "workable:bask-health-1:9C2964C7CD": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:qumulo:43855947-3a85-4d1c-8b8e-e0c0ddcaf183": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:skydio:8a237302-3fe8-4403-b32b-7690f333ba52": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master",
+     "bachelor",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "himalayas:IN:python-developer-intern": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:hex:45022740-b0ca-4a54-a98b-b90f9b4a9a30": {
+  "claims": {
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:veeda-ai:84dfad5c-d790-4c4a-9411-40b676b1abbb": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "himalayas:IN:data-entry-intern": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:rivianvw.tech:c8cc0294-fc17-425a-895e-230f74a7880c": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "himalayas:IN:product-design-intern": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:NPX:048ca8da-bfb9-4454-8147-ac9497629634": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:quberesearchandtechnologies:8785833002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:stripe:8130807": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:quberesearchandtechnologies:8773084002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:keyrock:99a38fdd-4250-42b9-a92b-5c0f48d563fd": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:dvtrading:4719135005": {
+  "claims": {
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "lever:matchgroup:ea935282-60f4-4fbf-a955-32002ccc74e1": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:asteraearlycareer2027:4739756005": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "lever:parallelwireless:d30be600-d1cd-4579-9875-ac70c72a4426": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:axon:7779874003": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:flowtraders:8102618": {
+  "claims": {
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:quberesearchandtechnologies:8749918002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:optiverus:8713409002": {
+  "claims": {
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:squarepointcapital:8045124": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:relling:7bd1608d-00e2-432a-b2ff-99ce92c13cf3": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:idmeuniversityrecruiting:8041991003": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "lever:questanalytics:8e5758b7-6945-4c22-9f89-3d029ca9716f": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:Sierra:ef896ee9-e903-4a1f-84c2-537373cb9081": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:samsungresearchamericainternship:8983802002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:regent:2b98602b-2060-45c7-a916-ae7ca9656fd3": {
+  "claims": {},
+  "doubts": {}
+ },
+ "workable:infleqtion:084601DB2C": {
+  "claims": {
+   "school": {
+    "names": [],
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:iconiqhandshake:8394060": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:addepar1:8927543002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:rocketlab:7990270003": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   },
+   "gpa": {
+    "minimum": 3.0,
+    "scale": 4.0
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:arcesiumllc:5262605007": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "lever:SimbeRobotics:96ee45fb-f094-4751-a43d-3e376f32667f": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:langanengineeringandenvironmentalservicesllc:4403095009": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ }
+}
