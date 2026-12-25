@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote as urlquote
+from urllib.parse import urlsplit
 
 from .llm import Asker, in_parallel
 from .models import Posting, Reading
@@ -31,7 +34,13 @@ def _places(p: Posting) -> set[str]:
 
 
 def _cell(text: str) -> str:
-    return " ".join(text.replace("|", "/").split())
+    """Posting text comes from outside, so nothing in it may act as Markdown or HTML."""
+    text = " ".join(text.replace("|", "/").split())
+    return re.sub(r"([\\`*_\[\]<>])", r"\\\1", text)
+
+
+def _url(url: str) -> str:
+    return urlquote(url, safe=":/?#@!$&+,;=%~")
 
 
 def _row(p: Posting, r: Reading) -> dict[str, str]:
@@ -56,6 +65,7 @@ def publish(store: Store, asker: Asker, out: Path, limit: int, today: date) -> i
         for p in merge_duplicates(store.open_postings())
         if _tech(p) and _places(p) != {"US"} and is_current(p, today)
         and (_places(p) or p.remote) and p.source != "himalayas"
+        and urlsplit(p.url).scheme in ("http", "https")
     ]  # fmt: skip
     pool.sort(key=lambda p: p.posted or date.min, reverse=True)
     rows = []
@@ -76,8 +86,8 @@ def publish(store: Store, asker: Asker, out: Path, limit: int, today: date) -> i
         "|---|---|---|---|---|---|---|---|",
     ]
     for r in rows:
-        cells = [r["countries"], r["company"], f"[{_cell(r['title'])}]({r['url']})", r["degree"]]
-        cells += [r["graduating"], r["visa"], r["posted"], r["closes"]]
-        lines.append("| " + " | ".join(_cell(c) for c in cells) + " |")
+        cells = [r["countries"], _cell(r["company"]), f"[{_cell(r['title'])}]({_url(r['url'])})"]
+        cells += [r["degree"], r["graduating"], r["visa"], r["posted"], r["closes"]]
+        lines.append("| " + " | ".join(cells) + " |")
     out.write_text("\n".join(lines) + "\n")
     return len(rows)

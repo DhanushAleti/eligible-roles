@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import shlex
 from datetime import date
 from html import escape
 from urllib.parse import urlsplit
@@ -90,7 +91,7 @@ def _role(row: Row, status: str) -> str:
         )
     lines.append(
         f"<details><summary>Why</summary><ul class=why>{why}</ul>"
-        f"<p class=soft>Packet: <code>eligible packet {escape(p.uid)}</code></p></details>"
+        f"<p class=soft>Packet: <code>eligible packet {escape(shlex.quote(p.uid))}</code></p></details>"
     )
     return f'<li class="role" data-v="{d.outcome}">{"".join(lines)}</li>'
 

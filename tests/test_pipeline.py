@@ -1,6 +1,7 @@
 """The whole path with a scripted model, including a model that lies."""
 
 from datetime import date
+from pathlib import Path
 
 import pytest
 from conftest import posting
@@ -10,6 +11,7 @@ from eligible_roles.match import Match, Requirement, checked
 from eligible_roles.models import Fact, Outcome, Profile
 from eligible_roles.packet import draft, prepare, render
 from eligible_roles.pipeline import candidates, shortlist
+from eligible_roles.publish import publish
 from eligible_roles.report import page
 from eligible_roles.store import Store
 
@@ -163,6 +165,25 @@ def test_page_escapes_hostile_postings(me: Profile) -> None:
     assert "<script>alert" not in html
     assert "javascript:" not in html
     assert "<img>" not in html
+
+
+def test_public_list_and_page_defuse_hostile_text(me: Profile, tmp_path: Path) -> None:
+    store = Store(":memory:")
+    evil = "Data Intern](https://evil.example) <img src=x> | x"
+    script = Script(**{evil: {"read": {}}, "Data Intern": {"read": {}}})
+    rows = [
+        posting(uid="1", title=evil, url="https://example.com/a)b", posted=TODAY),
+        posting(uid="2", url="javascript:alert(1)", posted=TODAY, text="Other."),
+    ]
+    store.save_board("t", "b", rows)
+    out = tmp_path / "roles.md"
+    assert publish(store, Asker(store, script, 1.0), out, 10, TODAY) == 1
+    text = out.read_text()
+    assert r"Data Intern\](https://evil.example) \<img src=x\> / x](" in text
+    assert "(https://example.com/a%29b)" in text
+    assert "javascript:" not in text
+    html = page(shortlist([posting(uid="a;id", title="Data Intern")], me, None), {}, TODAY)
+    assert "eligible packet &#x27;a;id&#x27;" in html
 
 
 def test_packet_uses_the_second_reader(me: Profile) -> None:
