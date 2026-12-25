@@ -1,0 +1,412 @@
+{
+ "greenhouse:wurljobs:4731130006": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "gpa": {
+    "minimum": 3.5,
+    "scale": 4.0
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:oneethos:4459298009": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "lever:dynamiccatholic:6f369fbb-922e-4b2c-82d2-bd3d0862d6c9": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:scoutspace:5489233008": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd"
+    ]
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   }
+  },
+  "doubts": {}
+ },
+ "lever:acceldata:d69a1a62-284c-47d1-b74f-ea02dffad32f": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:spacex:8621749002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "gpa": {
+    "minimum": 3.5,
+    "scale": 4.0
+   }
+  },
+  "doubts": {}
+ },
+ "himalayas:IN:trainee-advanced-analytics-948929505": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:enterpret:7723230003": {
+  "claims": {},
+  "doubts": {}
+ },
+ "workable:datavisor-jobs:2FB6A93BF6": {
+  "claims": {},
+  "doubts": {}
+ },
+ "himalayas:IN:iit-delhi-software-engineering-intern-2027-intern-india": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:melotech:db940f5c-7343-4cbe-be9f-def888ef301e": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:rubrik:8506024": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "himalayas:IN:react-native-developer-intern": {
+  "claims": {},
+  "doubts": {}
+ },
+ "himalayas:IN:web-developer-intern-236671837": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:jumptrading:8027860": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "lever:woven-by-toyota:3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:secretariatadvisorsllc:4504740009": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:light-inc:9079d1ba-a35a-4e4b-9b07-820e85d921b9": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:point72:8486835002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "workable:fuku:B11778DF6F": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:snowflake:ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "lever:geocomply-2:11ad6237-db76-46e5-8ee9-43db2855fa22": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:mavensecuritiesholdingltd:7806970": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:teza-technologies:97aa06da-19b6-4baf-b8e4-4cd3b7f229b8": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd",
+     "bachelor"
+    ]
+   },
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:wehrtyou:8052083": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "workable:trexquant:C08D3575FF": {
+  "claims": {},
+  "doubts": {}
+ },
+ "ashby:Perplexity:be94e89b-89d5-4f2a-a58b-7929c8d97f92": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:illumio:c7efc869-b5da-48ca-a6ce-defc15525a34": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:workshop:5237950007": {
+  "claims": {},
+  "doubts": {}
+ },
+ "greenhouse:cssmerge:8963704002": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:ecjobb:8230777": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:crypticvector:4529162009": {
+  "claims": {
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2029-12"
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:ntt-data-aivista:f294a7f1-5525-49ce-92ad-43746c667d40": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:echodyneinternships:4734264006": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:andurilindustries:5313298007": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:bandwidth:8414440": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "experience": {
+    "min_years": 0.0
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:ctccampusboard:4708230005": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-12"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:planetlabs:8458485": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   }
+  },
+  "doubts": {}
+ },
+ "ashby:gecko-robotics:c097505b-0a28-4a33-a917-268f463641e8": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-12"
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "doubts": {}
+ },
+ "greenhouse:dmcengineering_campus:5510719008": {
+  "claims": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   },
+   "gpa": {
+    "minimum": 3.4,
+    "scale": 4.0
+   }
+  },
+  "doubts": {}
+ }
+}

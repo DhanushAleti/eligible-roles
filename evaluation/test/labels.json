@@ -41,7 +41,23 @@
     }
    ]
   },
-  "note": "'US/CA Remote' could be Canada or California."
+  "note": "'US/CA Remote' could be Canada or California.",
+  "posting": {
+   "uid": "greenhouse:wurljobs:4731130006",
+   "source": "greenhouse",
+   "board": "wurljobs",
+   "company": "Wurl",
+   "title": "Data Engineering Intern (Remote)",
+   "url": "https://job-boards.greenhouse.io/wurljobs/jobs/4731130006",
+   "locations": [
+    "Remote - United States"
+   ],
+   "remote": true,
+   "employment_type": "",
+   "posted": "2026-11-20",
+   "deadline": null
+  },
+  "sha256": "e628b2a4cd755088d376f904d9088318c663c4c4251ece8c8313967b1fbdc0f5"
  },
  {
   "uid": "greenhouse:oneethos:4459298009",
@@ -66,13 +82,45 @@
     }
    ]
   },
-  "note": "E-Verify text is not a visa policy. 'Technology related education' names no field."
+  "note": "E-Verify text is not a visa policy. 'Technology related education' names no field.",
+  "posting": {
+   "uid": "greenhouse:oneethos:4459298009",
+   "source": "greenhouse",
+   "board": "oneethos",
+   "company": "OneEthos",
+   "title": "Product Management Intern (Fall 2026/Spring- Summer 2027)",
+   "url": "https://job-boards.greenhouse.io/oneethos/jobs/4459298009",
+   "locations": [
+    "United States - Remote"
+   ],
+   "remote": true,
+   "employment_type": "",
+   "posted": "2026-10-21",
+   "deadline": null
+  },
+  "sha256": "83e6c0e5f61958037e77307c45211aab81232994f669816579480ceb2c169c17"
  },
  {
   "uid": "lever:dynamiccatholic:6f369fbb-922e-4b2c-82d2-bd3d0862d6c9",
   "labels": {},
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "lever:dynamiccatholic:6f369fbb-922e-4b2c-82d2-bd3d0862d6c9",
+   "source": "lever",
+   "board": "dynamiccatholic",
+   "company": "Dynamiccatholic",
+   "title": "Part-Time Donor Growth Intern",
+   "url": "https://jobs.lever.co/dynamiccatholic/6f369fbb-922e-4b2c-82d2-bd3d0862d6c9",
+   "locations": [
+    "Greater Cincinnati"
+   ],
+   "remote": false,
+   "employment_type": "Part-Time",
+   "posted": "2026-08-26",
+   "deadline": null
+  },
+  "sha256": "fd4c8ad88803f13c5a5fd99497ae0eef07597c15b150b075499897186a0a1419"
  },
  {
   "uid": "greenhouse:scoutspace:5489233008",
@@ -121,7 +169,23 @@
     }
    ]
   },
-  "note": "ITAR list ends with 'or eligible to obtain' a State Department authorization, so it can be read either way."
+  "note": "ITAR list ends with 'or eligible to obtain' a State Department authorization, so it can be read either way.",
+  "posting": {
+   "uid": "greenhouse:scoutspace:5489233008",
+   "source": "greenhouse",
+   "board": "scoutspace",
+   "company": "Scout Space",
+   "title": "GNC and Astrodynamics Engineering Intern (Summer 2027)",
+   "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489233008",
+   "locations": [
+    "Reston, VA - Remote"
+   ],
+   "remote": true,
+   "employment_type": "",
+   "posted": "2026-11-19",
+   "deadline": null
+  },
+  "sha256": "e95f82fb14bbd83d7039f8d466ffb62894c037edaee334a02a1241b9cd900efd"
  },
  {
   "uid": "lever:acceldata:d69a1a62-284c-47d1-b74f-ea02dffad32f",
@@ -138,7 +202,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "lever:acceldata:d69a1a62-284c-47d1-b74f-ea02dffad32f",
+   "source": "lever",
+   "board": "acceldata",
+   "company": "Acceldata",
+   "title": "Field Engineering Co-Op",
+   "url": "https://jobs.lever.co/acceldata/d69a1a62-284c-47d1-b74f-ea02dffad32f",
+   "locations": [
+    "Kitchener"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-05-08",
+   "deadline": null
+  },
+  "sha256": "6ddda4ad00977871c95319267606537ee33bab2c9306979bc2f9a256f8966181"
  },
  {
   "uid": "greenhouse:spacex:8621749002",
@@ -172,7 +252,23 @@
    }
   },
   "also_ok": {},
-  "note": "GPA is only preferred."
+  "note": "GPA is only preferred.",
+  "posting": {
+   "uid": "greenhouse:spacex:8621749002",
+   "source": "greenhouse",
+   "board": "spacex",
+   "company": "SpaceX",
+   "title": "Spring 2027 Graduate Engineer Internship/Co-op",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002",
+   "locations": [
+    "Flexible - Any SpaceX Site"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-08-03",
+   "deadline": null
+  },
+  "sha256": "b0b46abc99598709347a87f14049755da30f54562154fa3d97f5adbca8122e5e"
  },
  {
   "uid": "himalayas:IN:trainee-advanced-analytics-948929505",
@@ -207,13 +303,45 @@
     }
    ]
   },
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "himalayas:IN:trainee-advanced-analytics-948929505",
+   "source": "himalayas",
+   "board": "Intern/IN",
+   "company": "Saks OFF 5TH",
+   "title": "Trainee,Advanced Analytics",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-advanced-analytics-948929505?utm_source=api",
+   "locations": [
+    "India"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-12-16",
+   "deadline": "2027-02-14"
+  },
+  "sha256": "cf77c6f557c5add5cc4b860007cb98b7ab221da6bbb1b58ac5c9ba407106e829"
  },
  {
   "uid": "greenhouse:enterpret:7723230003",
   "labels": {},
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:enterpret:7723230003",
+   "source": "greenhouse",
+   "board": "enterpret",
+   "company": "Enterpret",
+   "title": "Machine Learning Intern",
+   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
+   "locations": [
+    "Bengaluru"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-05-04",
+   "deadline": null
+  },
+  "sha256": "f94636f6e1302d52aa4fdd42613846b134476ae0ca1344fa51736bed1a1ec4a0"
  },
  {
   "uid": "workable:datavisor-jobs:2FB6A93BF6",
@@ -233,7 +361,23 @@
     null
    ]
   },
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "workable:datavisor-jobs:2FB6A93BF6",
+   "source": "workable",
+   "board": "datavisor-jobs",
+   "company": "DataVisor",
+   "title": "Software Engineer Internship - Winter 2027",
+   "url": "https://apply.workable.com/j/2FB6A93BF6",
+   "locations": [
+    "Toronto, Canada"
+   ],
+   "remote": true,
+   "employment_type": "Full-time",
+   "posted": "2026-11-04",
+   "deadline": null
+  },
+  "sha256": "718ee41fd4f3d2575fbc45aa99665fca4a2729457faba841680ae89a0bec851b"
  },
  {
   "uid": "himalayas:IN:iit-delhi-software-engineering-intern-2027-intern-india",
@@ -291,7 +435,23 @@
     }
    ]
   },
-  "note": "CGPA scale is not written; 10 is the Indian one."
+  "note": "CGPA scale is not written; 10 is the Indian one.",
+  "posting": {
+   "uid": "himalayas:IN:iit-delhi-software-engineering-intern-2027-intern-india",
+   "source": "himalayas",
+   "board": "Intern/IN",
+   "company": "Atlassian",
+   "title": "IIT Delhi - Software Engineering Intern, 2027 Intern India",
+   "url": "https://himalayas.app/companies/atlassian/jobs/iit-delhi-software-engineering-intern-2027-intern-india?utm_source=api",
+   "locations": [
+    "India"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-11-19",
+   "deadline": "2026-12-28"
+  },
+  "sha256": "6b6f1a8c8d2fcc26d19ab2d81832ee92a40a347166456a45afc3cc46e961d80a"
  },
  {
   "uid": "ashby:melotech:db940f5c-7343-4cbe-be9f-def888ef301e",
@@ -327,7 +487,25 @@
     null
    ]
   },
-  "note": "Fields come under 'typically'."
+  "note": "Fields come under 'typically'.",
+  "posting": {
+   "uid": "ashby:melotech:db940f5c-7343-4cbe-be9f-def888ef301e",
+   "source": "ashby",
+   "board": "melotech",
+   "company": "Melotech",
+   "title": "Founders Associate Intern | Summer 2027",
+   "url": "https://jobs.ashbyhq.com/melotech/db940f5c-7343-4cbe-be9f-def888ef301e",
+   "locations": [
+    "Berlin, Germany",
+    "New York",
+    "London"
+   ],
+   "remote": true,
+   "employment_type": "FullTime",
+   "posted": "2026-10-15",
+   "deadline": null
+  },
+  "sha256": "d3325e6106e879b1b5aef2ec90c489d412d5c4f7f37eb503cb06fb0e79af3a72"
  },
  {
   "uid": "greenhouse:rubrik:8506024",
@@ -390,7 +568,23 @@
     }
    ]
   },
-  "note": "Three kinds of applicant, each with its own rule."
+  "note": "Three kinds of applicant, each with its own rule.",
+  "posting": {
+   "uid": "greenhouse:rubrik:8506024",
+   "source": "greenhouse",
+   "board": "rubrik",
+   "company": "Rubrik Job Board",
+   "title": "Product Management Intern",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+   "locations": [
+    "Bangalore"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-24",
+   "deadline": null
+  },
+  "sha256": "1f6a40d368a1ce222843f3af76374c85707a574a45994ecc3c242046285e3a37"
  },
  {
   "uid": "himalayas:IN:react-native-developer-intern",
@@ -408,7 +602,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "himalayas:IN:react-native-developer-intern",
+   "source": "himalayas",
+   "board": "Intern/IN",
+   "company": "OSOS Private Limited",
+   "title": "React Native Developer Intern",
+   "url": "https://himalayas.app/companies/osos-private-limited/jobs/react-native-developer-intern?utm_source=api",
+   "locations": [
+    "India"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-12-19",
+   "deadline": "2027-01-17"
+  },
+  "sha256": "89b7285ba5016fd7d7fb9e897f60dcb76cf274b21a6aea00608fdd0f66c0f35d"
  },
  {
   "uid": "himalayas:IN:web-developer-intern-236671837",
@@ -427,7 +637,23 @@
     null
    ]
   },
-  "note": "'Flexible internship duration, from 1 to 6 months'"
+  "note": "'Flexible internship duration, from 1 to 6 months'",
+  "posting": {
+   "uid": "himalayas:IN:web-developer-intern-236671837",
+   "source": "himalayas",
+   "board": "Intern/IN",
+   "company": "Internshiphub",
+   "title": "Web Developer Intern",
+   "url": "https://himalayas.app/companies/internshiphub/jobs/web-developer-intern-236671837?utm_source=api",
+   "locations": [
+    "India"
+   ],
+   "remote": true,
+   "employment_type": "Intern",
+   "posted": "2026-12-12",
+   "deadline": "2027-02-10"
+  },
+  "sha256": "6b0b6654a6697dac387092ff2b138252423e43c9aeec4e415c2d3b3be7d33b20"
  },
  {
   "uid": "greenhouse:jumptrading:8027860",
@@ -456,7 +682,23 @@
     }
    ]
   },
-  "note": "A bachelor's degree is asked for; higher ones are not excluded."
+  "note": "A bachelor's degree is asked for; higher ones are not excluded.",
+  "posting": {
+   "uid": "greenhouse:jumptrading:8027860",
+   "source": "greenhouse",
+   "board": "jumptrading",
+   "company": "Jump Trading",
+   "title": "Campus C++ Software Engineer (Intern)",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
+   "locations": [
+    "Hong Kong; Shanghai"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-03",
+   "deadline": null
+  },
+  "sha256": "5adff14d694bd1f80197c1603b7eeb8260d2c52ee08a1cddbd807fd943d37a20"
  },
  {
   "uid": "lever:woven-by-toyota:3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
@@ -476,7 +718,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "lever:woven-by-toyota:3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
+   "source": "lever",
+   "board": "woven-by-toyota",
+   "company": "Woven By Toyota",
+   "title": "Software Engineer, Data Search (Internship)",
+   "url": "https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
+   "locations": [
+    "London"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-12-07",
+   "deadline": null
+  },
+  "sha256": "8d5d448137e7c1e798a601826d1efcf879385e8a8521b615cd51273a50c8e3db"
  },
  {
   "uid": "greenhouse:secretariatadvisorsllc:4504740009",
@@ -502,7 +760,23 @@
     }
    ]
   },
-  "note": "Asks for a UK 2:1, which is not a GPA."
+  "note": "Asks for a UK 2:1, which is not a GPA.",
+  "posting": {
+   "uid": "greenhouse:secretariatadvisorsllc:4504740009",
+   "source": "greenhouse",
+   "board": "secretariatadvisorsllc",
+   "company": "Secretariat",
+   "title": "Intern, Construction Quantum",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4504740009",
+   "locations": [
+    "Brisbane, Queensland, Australia"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-11-12",
+   "deadline": null
+  },
+  "sha256": "1eb12a63ed9e0f7da4000071ea4138ea755630e0e286a841718a409df62e57cf"
  },
  {
   "uid": "ashby:light-inc:9079d1ba-a35a-4e4b-9b07-820e85d921b9",
@@ -516,7 +790,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "ashby:light-inc:9079d1ba-a35a-4e4b-9b07-820e85d921b9",
+   "source": "ashby",
+   "board": "light-inc",
+   "company": "Light Inc",
+   "title": "AI Engineering Intern",
+   "url": "https://jobs.ashbyhq.com/light-inc/9079d1ba-a35a-4e4b-9b07-820e85d921b9",
+   "locations": [
+    "London, United Kingdom"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-09-13",
+   "deadline": null
+  },
+  "sha256": "ee182709e59484eb56e3e8f143bbfc18b9fb6b3b9330c0e9706dc09b3cc196b5"
  },
  {
   "uid": "greenhouse:point72:8486835002",
@@ -551,7 +841,23 @@
     null
    ]
   },
-  "note": "Listed under 'Desirable Candidates'."
+  "note": "Listed under 'Desirable Candidates'.",
+  "posting": {
+   "uid": "greenhouse:point72:8486835002",
+   "source": "greenhouse",
+   "board": "point72",
+   "company": "Point72",
+   "title": "Quantitative Researcher Intern",
+   "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+   "locations": [
+    "Singapore"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-03-31",
+   "deadline": null
+  },
+  "sha256": "6cf66175ec4b05fd047f09b5710d8f8f34c68d70b205b40b9c3c0c98e45063bf"
  },
  {
   "uid": "workable:fuku:B11778DF6F",
@@ -576,7 +882,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "workable:fuku:B11778DF6F",
+   "source": "workable",
+   "board": "fuku",
+   "company": "Fuku",
+   "title": "Data Warehouse Intern",
+   "url": "https://apply.workable.com/j/B11778DF6F",
+   "locations": [
+    "Singapore, Singapore"
+   ],
+   "remote": false,
+   "employment_type": "Full-time",
+   "posted": "2026-11-02",
+   "deadline": null
+  },
+  "sha256": "70433938bc07c7a2e109c87a1c3891279ab9f134e09a14c68e8f53aeba44e78b"
  },
  {
   "uid": "ashby:snowflake:ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8",
@@ -611,7 +933,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "ashby:snowflake:ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8",
+   "source": "ashby",
+   "board": "snowflake",
+   "company": "Snowflake",
+   "title": "Software Engineer Intern - Berlin (2027)",
+   "url": "https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8",
+   "locations": [
+    "DE-Berlin-Trion Building, Germany"
+   ],
+   "remote": false,
+   "employment_type": "FullTime",
+   "posted": "2026-09-29",
+   "deadline": null
+  },
+  "sha256": "3b5ab0521e07e1883c7fd5a38161d22ce6e73679c4970dff7183bfec3d983e5c"
  },
  {
   "uid": "lever:geocomply-2:11ad6237-db76-46e5-8ee9-43db2855fa22",
@@ -623,7 +961,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "lever:geocomply-2:11ad6237-db76-46e5-8ee9-43db2855fa22",
+   "source": "lever",
+   "board": "geocomply-2",
+   "company": "Geocomply 2",
+   "title": "Data Analyst Intern",
+   "url": "https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22",
+   "locations": [
+    "Ho Chi Minh, Vietnam"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-11-25",
+   "deadline": null
+  },
+  "sha256": "ef89ca4ae9a4444b78a15f8366dead697ab65b15b9c8dd795b735ca3f47c80ce"
  },
  {
   "uid": "greenhouse:mavensecuritiesholdingltd:7806970",
@@ -646,7 +1000,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:mavensecuritiesholdingltd:7806970",
+   "source": "greenhouse",
+   "board": "mavensecuritiesholdingltd",
+   "company": "Maven",
+   "title": "London Trader Summer Internship 2027",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970",
+   "locations": [
+    "London"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-07",
+   "deadline": null
+  },
+  "sha256": "0ab370284ded23268a77c1d66960d1dea6ed77f78ba7178790dfd143328974d4"
  },
  {
   "uid": "ashby:teza-technologies:97aa06da-19b6-4baf-b8e4-4cd3b7f229b8",
@@ -714,7 +1084,25 @@
     }
    ]
   },
-  "note": "Each of three streams has its own degree rule."
+  "note": "Each of three streams has its own degree rule.",
+  "posting": {
+   "uid": "ashby:teza-technologies:97aa06da-19b6-4baf-b8e4-4cd3b7f229b8",
+   "source": "ashby",
+   "board": "teza-technologies",
+   "company": "Teza Technologies",
+   "title": "Teza 2027 \"Quantitative Research\" Internship",
+   "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8",
+   "locations": [
+    "London, United Kingdom",
+    "Yerevan",
+    "Austin"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-12-04",
+   "deadline": null
+  },
+  "sha256": "913fbaad7622597d00bdb17b07f45530e929bfd87424517cbd3eec2f07c73c58"
  },
  {
   "uid": "greenhouse:wehrtyou:8052083",
@@ -736,7 +1124,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:wehrtyou:8052083",
+   "source": "greenhouse",
+   "board": "wehrtyou",
+   "company": "Hudson River Trading",
+   "title": "Software Engineering Internship (C++ or Python) – Summer 2027",
+   "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083",
+   "locations": [
+    "Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-07-13",
+   "deadline": null
+  },
+  "sha256": "5f8b9b353396e445fc4a218509f9f8c2f634ff6dec037a2c488ad12c25f54cd2"
  },
  {
   "uid": "workable:trexquant:C08D3575FF",
@@ -765,7 +1169,23 @@
     }
    ]
   },
-  "note": "'from July to September 2027'"
+  "note": "'from July to September 2027'",
+  "posting": {
+   "uid": "workable:trexquant:C08D3575FF",
+   "source": "workable",
+   "board": "trexquant",
+   "company": "Trexquant Investment",
+   "title": "Quantitative Researcher Intern - Summer 2027 (CHINA)",
+   "url": "https://apply.workable.com/j/C08D3575FF",
+   "locations": [
+    "Beijing, China"
+   ],
+   "remote": false,
+   "employment_type": "Other",
+   "posted": "2026-09-28",
+   "deadline": null
+  },
+  "sha256": "8d4335ba67a3d73cbd51e2e0818147247c14f699db2c12b21d9b05057e1af530"
  },
  {
   "uid": "ashby:Perplexity:be94e89b-89d5-4f2a-a58b-7929c8d97f92",
@@ -810,7 +1230,23 @@
     null
    ]
   },
-  "note": "Serbian university, or self-taught."
+  "note": "Serbian university, or self-taught.",
+  "posting": {
+   "uid": "ashby:Perplexity:be94e89b-89d5-4f2a-a58b-7929c8d97f92",
+   "source": "ashby",
+   "board": "Perplexity",
+   "company": "Perplexity",
+   "title": "Internship - Search Backend Infra Engineer",
+   "url": "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92",
+   "locations": [
+    "Belgrade, Serbia"
+   ],
+   "remote": false,
+   "employment_type": "FullTime",
+   "posted": "2026-07-01",
+   "deadline": null
+  },
+  "sha256": "afa2c4134eeb939e319ae3a3077582d9311651dbb490d02ba420386d2a80454c"
  },
  {
   "uid": "ashby:illumio:c7efc869-b5da-48ca-a6ce-defc15525a34",
@@ -840,7 +1276,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "ashby:illumio:c7efc869-b5da-48ca-a6ce-defc15525a34",
+   "source": "ashby",
+   "board": "illumio",
+   "company": "Illumio",
+   "title": "Technical Program Manager Intern",
+   "url": "https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34",
+   "locations": [
+    "Sunnyvale, California - HQ, United States"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-11-23",
+   "deadline": null
+  },
+  "sha256": "6a5c2f73dd94a8a6cadee4f90e66c90a9a6a4e4598a2796c08f2805db169d823"
  },
  {
   "uid": "greenhouse:workshop:5237950007",
@@ -851,7 +1303,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:workshop:5237950007",
+   "source": "greenhouse",
+   "board": "workshop",
+   "company": "Workshop",
+   "title": "Product Design Intern (Summer 2027)",
+   "url": "https://job-boards.greenhouse.io/workshop/jobs/5237950007",
+   "locations": [
+    "Omaha, Nebraska, United States"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-14",
+   "deadline": null
+  },
+  "sha256": "29a283607122813f6e30322afafbf2cd5e7c22b635e7263626601e41d7ca9f8b"
  },
  {
   "uid": "greenhouse:cssmerge:8963704002",
@@ -896,7 +1364,23 @@
     null
    ]
   },
-  "note": "'late May through September'"
+  "note": "'late May through September'",
+  "posting": {
+   "uid": "greenhouse:cssmerge:8963704002",
+   "source": "greenhouse",
+   "board": "cssmerge",
+   "company": "ATOMS Careers page",
+   "title": "Software Engineering Intern - 2027 Summer Term",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-11-26",
+   "deadline": null
+  },
+  "sha256": "36793dd6bce6d4d8668887aae55bd4cacb144a86607393a44ceeef8b12a456fd"
  },
  {
   "uid": "greenhouse:ecjobb:8230777",
@@ -923,7 +1407,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:ecjobb:8230777",
+   "source": "greenhouse",
+   "board": "ecjobb",
+   "company": "CarGurus Early Careers",
+   "title": "Software Development Engineer Intern (Full Stack)",
+   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
+   "locations": [
+    "Boston, Massachusetts, United States"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-09-30",
+   "deadline": null
+  },
+  "sha256": "3f0a413e745547eeca257727fcbcc0a6cecf6205f7cfae2db8623debcf7a481b"
  },
  {
   "uid": "greenhouse:crypticvector:4529162009",
@@ -956,7 +1456,23 @@
     }
    ]
   },
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:crypticvector:4529162009",
+   "source": "greenhouse",
+   "board": "crypticvector",
+   "company": "Cryptic Vector",
+   "title": "Cyber Engineering Intern",
+   "url": "https://job-boards.greenhouse.io/crypticvector/jobs/4529162009",
+   "locations": [
+    "Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-01",
+   "deadline": null
+  },
+  "sha256": "14e1de99f2b027de55895964e2b491e3bb37e5d5f2dc281be0bd23897ad7e63f"
  },
  {
   "uid": "ashby:ntt-data-aivista:f294a7f1-5525-49ce-92ad-43746c667d40",
@@ -983,7 +1499,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "ashby:ntt-data-aivista:f294a7f1-5525-49ce-92ad-43746c667d40",
+   "source": "ashby",
+   "board": "ntt-data-aivista",
+   "company": "Ntt Data Aivista",
+   "title": "Postdoctoral AI Scientist",
+   "url": "https://jobs.ashbyhq.com/ntt-data-aivista/f294a7f1-5525-49ce-92ad-43746c667d40",
+   "locations": [
+    "San Francisco Bay Area, United States"
+   ],
+   "remote": false,
+   "employment_type": "Intern",
+   "posted": "2026-10-23",
+   "deadline": null
+  },
+  "sha256": "6aeb5eda8a69f2ad1b52f50b4742d97c954cf00c3cfe1e1c4871a078bf4c365a"
  },
  {
   "uid": "greenhouse:echodyneinternships:4734264006",
@@ -997,7 +1529,23 @@
    }
   },
   "also_ok": {},
-  "note": "Summer with no year. The export text only says they will ask about status."
+  "note": "Summer with no year. The export text only says they will ask about status.",
+  "posting": {
+   "uid": "greenhouse:echodyneinternships:4734264006",
+   "source": "greenhouse",
+   "board": "echodyneinternships",
+   "company": "Internships at Echodyne",
+   "title": "Summer Intern - Software Test Engineering",
+   "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006",
+   "locations": [
+    "Kirkland, WA"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-07",
+   "deadline": null
+  },
+  "sha256": "407cf0dc8e7f1be4d2349d06ce0d48e0503b8921323b6837e322859ae604ced6"
  },
  {
   "uid": "greenhouse:andurilindustries:5313298007",
@@ -1039,7 +1587,23 @@
     }
    ]
   },
-  "note": "Must return to school after the internship; no date given."
+  "note": "Must return to school after the internship; no date given.",
+  "posting": {
+   "uid": "greenhouse:andurilindustries:5313298007",
+   "source": "greenhouse",
+   "board": "andurilindustries",
+   "company": "Anduril Industries",
+   "title": "2027 Optical Engineer Intern",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
+   "locations": [
+    "Boulder, Colorado, United States; Waltham, Massachusetts, United States"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-01",
+   "deadline": null
+  },
+  "sha256": "07abfdab9fdb2f52539c201bb825152b5163291eebdf10b2d6d07441ee686392"
  },
  {
   "uid": "greenhouse:bandwidth:8414440",
@@ -1067,7 +1631,23 @@
     }
    ]
   },
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:bandwidth:8414440",
+   "source": "greenhouse",
+   "board": "bandwidth",
+   "company": "Bandwidth",
+   "title": "Software Engineer Intern (Numbers) - Summer 2027",
+   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414440",
+   "locations": [
+    "Raleigh, NC"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-11-24",
+   "deadline": null
+  },
+  "sha256": "1063cdce6a63fa1a2e064b8d36e9c9fdb11b25b8f5848ba0c8ee863c7fce721a"
  },
  {
   "uid": "greenhouse:ctccampusboard:4708230005",
@@ -1098,7 +1678,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "greenhouse:ctccampusboard:4708230005",
+   "source": "greenhouse",
+   "board": "ctccampusboard",
+   "company": "CTC Campus - External, Not Advertised",
+   "title": "Software Engineering Internship - Summer 2027",
+   "url": "https://job-boards.greenhouse.io/ctccampusboard/jobs/4708230005",
+   "locations": [
+    "Chicago, Illinois, United States"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-07-20",
+   "deadline": null
+  },
+  "sha256": "feab05e096a27eea0f6c0e0f8f0afe98e8747c77b2bbe1e5e8a028dd6de3a533"
  },
  {
   "uid": "greenhouse:planetlabs:8458485",
@@ -1133,7 +1729,23 @@
     }
    ]
   },
-  "note": "Access without an export licence can be read as a status rule."
+  "note": "Access without an export licence can be read as a status rule.",
+  "posting": {
+   "uid": "greenhouse:planetlabs:8458485",
+   "source": "greenhouse",
+   "board": "planetlabs",
+   "company": "Planet",
+   "title": "Intern, Geometric Software Engineer",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-17",
+   "deadline": "2027-02-01"
+  },
+  "sha256": "d1d556a5c918b08f4894d27e0f3c63e7760c22d88fbcc1bb4c3715034cfceeb1"
  },
  {
   "uid": "ashby:gecko-robotics:c097505b-0a28-4a33-a917-268f463641e8",
@@ -1167,7 +1779,23 @@
    }
   },
   "also_ok": {},
-  "note": ""
+  "note": "",
+  "posting": {
+   "uid": "ashby:gecko-robotics:c097505b-0a28-4a33-a917-268f463641e8",
+   "source": "ashby",
+   "board": "gecko-robotics",
+   "company": "Gecko Robotics",
+   "title": "AI/Machine Learning Engineering Intern",
+   "url": "https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8",
+   "locations": [
+    "New York City, United States"
+   ],
+   "remote": false,
+   "employment_type": "FullTime",
+   "posted": "2026-09-16",
+   "deadline": null
+  },
+  "sha256": "597b10974a1ab8ea95ebd9b1928b1073bc83e18bd8eed81ad94c397cc985d3b9"
  },
  {
   "uid": "greenhouse:dmcengineering_campus:5510719008",
@@ -1209,6 +1837,22 @@
     null
    ]
   },
-  "note": "'UW Seattle' appears only in the title."
+  "note": "'UW Seattle' appears only in the title.",
+  "posting": {
+   "uid": "greenhouse:dmcengineering_campus:5510719008",
+   "source": "greenhouse",
+   "board": "dmcengineering_campus",
+   "company": "DMC Engineering - Campus Recruiting",
+   "title": "Test Systems Engineer Intern (UW Seattle Summer 2027)",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008",
+   "locations": [
+    "Seattle"
+   ],
+   "remote": false,
+   "employment_type": "",
+   "posted": "2026-12-14",
+   "deadline": null
+  },
+  "sha256": "f83ab44e5892412094510a78de29c2412f657e24882c4b1288165f815a6a8d7f"
  }
 ]
