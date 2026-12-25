@@ -89,6 +89,9 @@ sent to Claude when it compares or drafts, and nowhere else.
 - It covers companies on those five sources. Workday, LinkedIn, Indeed and SmartRecruiters are left
   out because they have no public API for this or their robots.txt says no.
 - The API backend has not been run live. Everything measured here went through Claude Code.
+- The AI shortlist has not finished a full run yet. Its reading, checking and rules are measured
+  above and a packet was made for a real role, but the whole command has only run to the end with
+  scripted answers or with `--no-ai`.
 - `eligible publish`, which writes a public list of roles, is tested only with scripted answers.
 - Nobody has measured whether the ranking by fit is any good.
 - Postings change. Read the posting yourself before you rely on an answer.
