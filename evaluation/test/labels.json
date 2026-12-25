@@ -1,0 +1,1214 @@
+[
+ {
+  "uid": "greenhouse:wurljobs:4731130006",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Data Science"
+    ],
+    "allows_related": true
+   },
+   "gpa": {
+    "minimum": 3.5,
+    "scale": 4
+   },
+   "experience": {
+    "min_years": 1
+   },
+   "duration": {
+    "min_weeks": 26
+   },
+   "remote": {
+    "countries": [
+     "US",
+     "CA"
+    ]
+   }
+  },
+  "also_ok": {
+   "remote": [
+    {
+     "countries": [
+      "US"
+     ]
+    }
+   ]
+  },
+  "note": "'US/CA Remote' could be Canada or California."
+ },
+ {
+  "uid": "greenhouse:oneethos:4459298009",
+  "labels": {
+   "remote": {
+    "countries": [
+     "US"
+    ]
+   },
+   "start": {
+    "earliest": "2026-08",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {
+   "field": [
+    {
+     "names": [
+      "technology"
+     ],
+     "allows_related": true
+    }
+   ]
+  },
+  "note": "E-Verify text is not a visa policy. 'Technology related education' names no field."
+ },
+ {
+  "uid": "lever:dynamiccatholic:6f369fbb-922e-4b2c-82d2-bd3d0862d6c9",
+  "labels": {},
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:scoutspace:5489233008",
+  "labels": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Astrodynamics",
+     "GNC"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   },
+   "remote": {
+    "countries": [
+     "US"
+    ]
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   }
+  },
+  "also_ok": {
+   "remote": [
+    null
+   ],
+   "work_auth": [
+    null
+   ],
+   "field": [
+    {
+     "names": [
+      "Astrodynamics",
+      "GNC",
+      "engineering"
+     ],
+     "allows_related": true
+    }
+   ]
+  },
+  "note": "ITAR list ends with 'or eligible to obtain' a State Department authorization, so it can be read either way."
+ },
+ {
+  "uid": "lever:acceldata:d69a1a62-284c-47d1-b74f-ea02dffad32f",
+  "labels": {
+   "field": {
+    "names": [
+     "Computer Science",
+     "Software Engineering"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 17
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:spacex:8621749002",
+  "labels": {
+   "degree": {
+    "levels": [
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "engineering",
+     "physics",
+     "math"
+    ],
+    "allows_related": false
+   },
+   "experience": {
+    "min_years": 0.5
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   },
+   "duration": {
+    "min_weeks": 12
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-03"
+   }
+  },
+  "also_ok": {},
+  "note": "GPA is only preferred."
+ },
+ {
+  "uid": "himalayas:IN:trainee-advanced-analytics-948929505",
+  "labels": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Mathematics",
+     "Statistics",
+     "Data Science",
+     "Software Engineering"
+    ],
+    "allows_related": false
+   },
+   "remote": {
+    "countries": [
+     "IN"
+    ]
+   }
+  },
+  "also_ok": {
+   "degree": [
+    {
+     "levels": [
+      "master",
+      "phd"
+     ]
+    }
+   ]
+  },
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:enterpret:7723230003",
+  "labels": {},
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "workable:datavisor-jobs:2FB6A93BF6",
+  "labels": {
+   "start": {
+    "earliest": "2026-12",
+    "latest": "2027-02"
+   },
+   "remote": {
+    "countries": [
+     "CA"
+    ]
+   }
+  },
+  "also_ok": {
+   "remote": [
+    null
+   ]
+  },
+  "note": ""
+ },
+ {
+  "uid": "himalayas:IN:iit-delhi-software-engineering-intern-2027-intern-india",
+  "labels": {
+   "school": {
+    "names": [
+     "IIT Delhi"
+    ],
+    "countries": []
+   },
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   },
+   "gpa": {
+    "minimum": 6,
+    "scale": 10
+   },
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Information Technology",
+     "Electrical",
+     "Electronics & Communication",
+     "Mathematics & Computation",
+     "Machine Learning & Intelligence"
+    ],
+    "allows_related": false
+   },
+   "remote": {
+    "countries": [
+     "IN"
+    ]
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-12"
+   }
+  },
+  "also_ok": {
+   "remote": [
+    null
+   ],
+   "start": [
+    null,
+    {
+     "earliest": "2027-01",
+     "latest": null
+    }
+   ]
+  },
+  "note": "CGPA scale is not written; 10 is the Indian one."
+ },
+ {
+  "uid": "ashby:melotech:db940f5c-7343-4cbe-be9f-def888ef301e",
+  "labels": {
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   },
+   "remote": {
+    "countries": [
+     "DE",
+     "US",
+     "GB"
+    ]
+   },
+   "field": {
+    "names": [
+     "Business",
+     "Economics",
+     "Mathematics"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {
+   "remote": [
+    null,
+    {
+     "countries": []
+    }
+   ],
+   "field": [
+    null
+   ]
+  },
+  "note": "Fields come under 'typically'."
+ },
+ {
+  "uid": "greenhouse:rubrik:8506024",
+  "labels": {
+   "duration": {
+    "min_weeks": 26
+   },
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "engineering",
+     "Computer Science"
+    ],
+    "allows_related": false
+   }
+  },
+  "also_ok": {
+   "degree": [
+    null
+   ],
+   "field": [
+    null,
+    {
+     "names": [
+      "Computer Science"
+     ],
+     "allows_related": false
+    },
+    {
+     "names": [
+      "engineering",
+      "Computer Science"
+     ],
+     "allows_related": true
+    },
+    {
+     "names": [
+      "Computer Science"
+     ],
+     "allows_related": true
+    }
+   ],
+   "school": [
+    {
+     "names": [
+      "Top IITs"
+     ],
+     "countries": []
+    },
+    {
+     "names": [
+      "IITs"
+     ],
+     "countries": []
+    }
+   ]
+  },
+  "note": "Three kinds of applicant, each with its own rule."
+ },
+ {
+  "uid": "himalayas:IN:react-native-developer-intern",
+  "labels": {
+   "remote": {
+    "countries": [
+     "IN"
+    ]
+   },
+   "duration": {
+    "min_weeks": 13
+   },
+   "experience": {
+    "min_years": 0.25
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "himalayas:IN:web-developer-intern-236671837",
+  "labels": {
+   "remote": {
+    "countries": [
+     "IN"
+    ]
+   },
+   "duration": {
+    "min_weeks": 4
+   }
+  },
+  "also_ok": {
+   "duration": [
+    null
+   ]
+  },
+  "note": "'Flexible internship duration, from 1 to 6 months'"
+ },
+ {
+  "uid": "greenhouse:jumptrading:8027860",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {
+   "degree": [
+    {
+     "levels": [
+      "bachelor",
+      "master",
+      "phd"
+     ]
+    }
+   ]
+  },
+  "note": "A bachelor's degree is asked for; higher ones are not excluded."
+ },
+ {
+  "uid": "lever:woven-by-toyota:3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
+  "labels": {
+   "degree": {
+    "levels": [
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering",
+     "Computer Systems"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:secretariatadvisorsllc:4504740009",
+  "labels": {
+   "duration": {
+    "min_weeks": 13
+   },
+   "field": {
+    "names": [
+     "Engineering",
+     "Construction",
+     "Quantity Surveying"
+    ],
+    "allows_related": false
+   }
+  },
+  "also_ok": {
+   "degree": [
+    {
+     "levels": [
+      "bachelor"
+     ]
+    }
+   ]
+  },
+  "note": "Asks for a UK 2:1, which is not a GPA."
+ },
+ {
+  "uid": "ashby:light-inc:9079d1ba-a35a-4e4b-9b07-820e85d921b9",
+  "labels": {
+   "school": {
+    "names": [
+     "University of Oxford",
+     "University of Cambridge"
+    ],
+    "countries": []
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:point72:8486835002",
+  "labels": {
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-07"
+   },
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "finance",
+     "economics",
+     "computer science",
+     "mathematics",
+     "physics"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {
+   "degree": [
+    null
+   ],
+   "field": [
+    null
+   ]
+  },
+  "note": "Listed under 'Desirable Candidates'."
+ },
+ {
+  "uid": "workable:fuku:B11778DF6F",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Software Engineering",
+     "Data Science"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 13
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "ashby:snowflake:ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering",
+     "Physics",
+     "Math"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 17
+   },
+   "start": {
+    "earliest": "2027-02",
+    "latest": null
+   },
+   "language": {
+    "required": [
+     "English"
+    ]
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "lever:geocomply-2:11ad6237-db76-46e5-8ee9-43db2855fa22",
+  "labels": {
+   "language": {
+    "required": [
+     "English"
+    ]
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:mavensecuritiesholdingltd:7806970",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   },
+   "duration": {
+    "min_weeks": 9
+   },
+   "start": {
+    "earliest": "2027-06",
+    "latest": "2027-06"
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "ashby:teza-technologies:97aa06da-19b6-4baf-b8e4-4cd3b7f229b8",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "graduation": {
+    "earliest": "2027-01",
+    "latest": "2028-03"
+   },
+   "field": {
+    "names": [
+     "Mathematics",
+     "Statistics",
+     "Physics",
+     "Computer Science",
+     "Information Technologies"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-01",
+    "latest": "2027-12"
+   }
+  },
+  "also_ok": {
+   "degree": [
+    {
+     "levels": [
+      "master",
+      "phd"
+     ]
+    }
+   ],
+   "start": [
+    null,
+    {
+     "earliest": "2027-01",
+     "latest": null
+    }
+   ],
+   "field": [
+    {
+     "names": [
+      "Mathematics",
+      "Statistics",
+      "Physics",
+      "Computer Science",
+      "Information Technologies",
+      "AI Technologies"
+     ],
+     "allows_related": true
+    },
+    {
+     "names": [
+      "Mathematics",
+      "Computer Science"
+     ],
+     "allows_related": true
+    }
+   ]
+  },
+  "note": "Each of three streams has its own degree rule."
+ },
+ {
+  "uid": "greenhouse:wehrtyou:8052083",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "computer science"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "workable:trexquant:C08D3575FF",
+  "labels": {
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   },
+   "duration": {
+    "min_weeks": 13
+   },
+   "start": {
+    "earliest": "2027-07",
+    "latest": "2027-07"
+   },
+   "language": {
+    "required": [
+     "English"
+    ]
+   }
+  },
+  "also_ok": {
+   "duration": [
+    {
+     "min_weeks": 9
+    }
+   ]
+  },
+  "note": "'from July to September 2027'"
+ },
+ {
+  "uid": "ashby:Perplexity:be94e89b-89d5-4f2a-a58b-7929c8d97f92",
+  "labels": {
+   "duration": {
+    "min_weeks": 12
+   },
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Engineering"
+    ],
+    "allows_related": true
+   },
+   "school": {
+    "names": [],
+    "countries": [
+     "RS"
+    ]
+   },
+   "language": {
+    "required": [
+     "English"
+    ]
+   }
+  },
+  "also_ok": {
+   "degree": [
+    null
+   ],
+   "field": [
+    null
+   ],
+   "school": [
+    null
+   ]
+  },
+  "note": "Serbian university, or self-taught."
+ },
+ {
+  "uid": "ashby:illumio:c7efc869-b5da-48ca-a6ce-defc15525a34",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "Engineering",
+     "Information Technology",
+     "Business"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 12
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-06"
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:workshop:5237950007",
+  "labels": {
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:cssmerge:8963704002",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Engineering"
+    ],
+    "allows_related": true
+   },
+   "graduation": {
+    "earliest": "2027-08",
+    "latest": "2028-09"
+   },
+   "gpa": {
+    "minimum": 3.7,
+    "scale": 4
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-05"
+   },
+   "duration": {
+    "min_weeks": 17
+   }
+  },
+  "also_ok": {
+   "start": [
+    {
+     "earliest": "2027-05",
+     "latest": "2027-07"
+    }
+   ],
+   "duration": [
+    null
+   ]
+  },
+  "note": "'late May through September'"
+ },
+ {
+  "uid": "greenhouse:ecjobb:8230777",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering",
+     "Software Engineering"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 11
+   },
+   "start": {
+    "earliest": "2027-06",
+    "latest": "2027-06"
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:crypticvector:4529162009",
+  "labels": {
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2030-12"
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering",
+     "Cyber Engineering"
+    ],
+    "allows_related": false
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   }
+  },
+  "also_ok": {
+   "field": [
+    {
+     "names": [
+      "Computer Science",
+      "Computer Engineering",
+      "Cyber Engineering"
+     ],
+     "allows_related": true
+    }
+   ]
+  },
+  "note": ""
+ },
+ {
+  "uid": "ashby:ntt-data-aivista:f294a7f1-5525-49ce-92ad-43746c667d40",
+  "labels": {
+   "degree": {
+    "levels": [
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Machine Learning",
+     "Artificial Intelligence",
+     "Statistics",
+     "Applied Mathematics",
+     "Electrical or Computer Engineering",
+     "Operations Research"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 52
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:echodyneinternships:4734264006",
+  "labels": {
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering"
+    ],
+    "allows_related": true
+   }
+  },
+  "also_ok": {},
+  "note": "Summer with no year. The export text only says they will ask about status."
+ },
+ {
+  "uid": "greenhouse:andurilindustries:5313298007",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Engineering",
+     "Physics",
+     "Astronomy"
+    ],
+    "allows_related": false
+   },
+   "work_auth": {
+    "policy": "citizens_only"
+   },
+   "duration": {
+    "min_weeks": 12
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {
+   "graduation": [
+    {
+     "earliest": "2027-08",
+     "latest": null
+    },
+    {
+     "earliest": "2027-11",
+     "latest": null
+    }
+   ]
+  },
+  "note": "Must return to school after the internship; no date given."
+ },
+ {
+  "uid": "greenhouse:bandwidth:8414440",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science"
+    ],
+    "allows_related": true
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   }
+  },
+  "also_ok": {
+   "experience": [
+    {
+     "min_years": 0
+    }
+   ]
+  },
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:ctccampusboard:4708230005",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "Computer Science",
+     "Computer Engineering"
+    ],
+    "allows_related": true
+   },
+   "graduation": {
+    "earliest": "2027-12",
+    "latest": "2028-06"
+   },
+   "duration": {
+    "min_weeks": 8
+   },
+   "start": {
+    "earliest": "2027-06",
+    "latest": "2027-06"
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:planetlabs:8458485",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master"
+    ]
+   },
+   "field": {
+    "names": [
+     "photogrammetry",
+     "engineering",
+     "physics",
+     "mathematics"
+    ],
+    "allows_related": true
+   },
+   "duration": {
+    "min_weeks": 10
+   },
+   "start": {
+    "earliest": "2027-06",
+    "latest": "2027-06"
+   }
+  },
+  "also_ok": {
+   "work_auth": [
+    {
+     "policy": "citizens_only"
+    }
+   ]
+  },
+  "note": "Access without an export licence can be read as a status rule."
+ },
+ {
+  "uid": "ashby:gecko-robotics:c097505b-0a28-4a33-a917-268f463641e8",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor",
+     "master",
+     "phd"
+    ]
+   },
+   "field": {
+    "names": [
+     "computer science",
+     "electrical engineering",
+     "applied mathematics",
+     "physics"
+    ],
+    "allows_related": true
+   },
+   "graduation": {
+    "earliest": "2027-12",
+    "latest": "2028-05"
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   },
+   "work_auth": {
+    "policy": "no_sponsorship"
+   }
+  },
+  "also_ok": {},
+  "note": ""
+ },
+ {
+  "uid": "greenhouse:dmcengineering_campus:5510719008",
+  "labels": {
+   "degree": {
+    "levels": [
+     "bachelor"
+    ]
+   },
+   "field": {
+    "names": [
+     "Mechanical",
+     "Electrical",
+     "Computer Engineering"
+    ],
+    "allows_related": true
+   },
+   "graduation": {
+    "earliest": "2028-01",
+    "latest": "2028-12"
+   },
+   "gpa": {
+    "minimum": 3.4,
+    "scale": 4
+   },
+   "start": {
+    "earliest": "2027-05",
+    "latest": "2027-07"
+   },
+   "school": {
+    "names": [
+     "UW Seattle"
+    ],
+    "countries": []
+   }
+  },
+  "also_ok": {
+   "school": [
+    null
+   ]
+  },
+  "note": "'UW Seattle' appears only in the title."
+ }
+]

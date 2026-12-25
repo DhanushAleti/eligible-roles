@@ -125,6 +125,7 @@ def truths(item: dict[str, Any]) -> list[Reading]:
 def score(folder: Path) -> None:
     items = json.loads((folder / "labels.json").read_text())
     names = [f.stem.split("_")[1] for f in sorted(folder.glob("predictions_*.json"))]
+    by_name: dict[str, dict[str, Any]] = {}
     for name in names:
         preds = json.loads((folder / f"predictions_{name}.json").read_text())
         scope = [f for f in FIELDS if name != "patterns" or f in PATTERN_FIELDS]
@@ -139,26 +140,43 @@ def score(folder: Path) -> None:
         stated = total["right"] + total["wrong"] + total["missed"]
         print("claims made that are correct:", wilson(total["right"], said))
         print("stated requirements found   :", wilson(total["right"], stated))
-        for who, me in PEOPLE.items():
-            tally: Counter[str] = Counter()
-            for i in items:
-                p = Posting.model_validate(i["posting"] | {"text": ""})
-                got = preds[i["uid"]]
-                ours = decide(p, as_reading(got["claims"]), me, got["doubts"]).outcome
-                ok = {decide(p, r, me).outcome for r in truths(i)}
-                block = Outcome.BLOCK
-                tally["same"] += ours in ok
-                tally["wrongly blocked"] += ours is block and block not in ok
-                tally["block missed"] += ok == {block} and ours is not block
-                tally["block missed, said pass"] += ok == {block} and ours is Outcome.PASS
-                tally["truly blocked"] += ok == {block}
-                tally["truly open"] += block not in ok
-            print(
-                f"{who}: same decision {wilson(tally['same'], len(items))}; "
-                f"wrongly blocked {tally['wrongly blocked']}/{tally['truly open']}; "
-                f"blocks missed {tally['block missed']}/{tally['truly blocked']} "
-                f"({tally['block missed, said pass']} shown as a pass)"
-            )
+        by_name[name] = preds
+        decisions(items, lambda p, me, preds=preds: _decide(p, me, preds))
+    if {"haiku", "opus"} <= by_name.keys():
+        print("\n## haiku reads all, opus re-reads what haiku does not block (what the tool does)")
+
+        def both(p: Posting, me: Profile) -> Outcome:
+            first = _decide(p, me, by_name["haiku"])
+            return first if first is Outcome.BLOCK else _decide(p, me, by_name["opus"])
+
+        decisions(items, both)
+
+
+def _decide(p: Posting, me: Profile, preds: dict[str, Any]) -> Outcome:
+    got = preds[p.uid]
+    return decide(p, as_reading(got["claims"]), me, got["doubts"]).outcome
+
+
+def decisions(items: list[dict[str, Any]], ours_for: Callable[..., Outcome]) -> None:
+    block = Outcome.BLOCK
+    for who, me in PEOPLE.items():
+        tally: Counter[str] = Counter()
+        for i in items:
+            p = Posting.model_validate(i["posting"] | {"text": ""})
+            ours = ours_for(p, me)
+            ok = {decide(p, r, me).outcome for r in truths(i)}
+            tally["same"] += ours in ok
+            tally["wrongly blocked"] += ours is block and block not in ok
+            tally["block missed"] += ok == {block} and ours is not block
+            tally["block missed, said pass"] += ok == {block} and ours is Outcome.PASS
+            tally["truly blocked"] += ok == {block}
+            tally["truly open"] += block not in ok
+        print(
+            f"{who}: same decision {wilson(tally['same'], len(items))}; "
+            f"wrongly blocked {tally['wrongly blocked']}/{tally['truly open']}; "
+            f"blocks missed {tally['block missed']}/{tally['truly blocked']} "
+            f"({tally['block missed, said pass']} shown as a pass)"
+        )
 
 
 KINDS = ["right", "wrong", "missed", "invented", "silent"]
