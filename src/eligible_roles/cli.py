@@ -14,14 +14,11 @@ from pydantic import ValidationError
 from . import boards as board_lists
 from .evidence import normal
 from .fetch import fetch
-from .gate import decide
 from .llm import Asker, LLMError, OverBudget, pick_backend
-from .match import match
 from .models import Profile
-from .packet import draft, render
+from .packet import prepare
 from .pipeline import candidates, shortlist
 from .publish import publish
-from .reader import read
 from .report import page
 from .store import Store
 
@@ -82,9 +79,7 @@ def cmd_packet(args: argparse.Namespace, store: Store) -> None:
     if not posting:
         sys.exit(f"No posting with id {args.uid}")
     asker = Asker(store, pick_backend(args.backend), args.budget)
-    checked = read(posting, asker)
-    decision = decide(posting, checked.reading, me, checked.doubts)
-    text = render(posting, decision, match(posting, me, asker), draft(posting, me, asker), me)
+    text = prepare(posting, me, asker)
     slug = re.sub(r"[^a-z0-9]+", "-", normal(f"{posting.company} {posting.title}")).strip("-")
     out = args.home / "packets" / f"{slug[:80]}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -137,7 +132,7 @@ def parser() -> argparse.ArgumentParser:
     s = sub.add_parser("fetch", help="read every board")
     s.add_argument("--fresh-hours", type=float, default=12, help="skip boards read this recently")
     s.set_defaults(run=cmd_fetch)
-    s = ai("shortlist", "read, check and rank postings", 3.0)
+    s = ai("shortlist", "read, check and rank postings", 5.0)
     s.add_argument("--limit", type=int, default=300, help="most postings to read")
     s.add_argument("--match", type=int, default=40, help="how many to compare with your facts")
     s.add_argument("--no-ai", action="store_true", help="patterns only; misses a lot")

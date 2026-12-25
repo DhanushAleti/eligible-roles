@@ -77,6 +77,8 @@ def _role(row: Row, status: str) -> str:
     ]
     if row.match:
         lines.append(f"<p>{escape(row.match.work)}</p><p>{escape(row.match.summary)}.</p>")
+    elif not row.read_twice:
+        lines.append("<p class=soft>Read once, not compared with your facts yet.</p>")
     if status:
         lines.append(f"<p><strong>Your status:</strong> {escape(status)}</p>")
     why = "".join(_reason(r) for r in d.reasons)

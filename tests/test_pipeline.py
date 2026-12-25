@@ -8,7 +8,7 @@ from conftest import posting
 from eligible_roles.llm import CONFIRM_MODEL, Answer, Asker, LLMError
 from eligible_roles.match import Match, Requirement, checked
 from eligible_roles.models import Fact, Outcome, Profile
-from eligible_roles.packet import draft, render
+from eligible_roles.packet import draft, prepare, render
 from eligible_roles.pipeline import candidates, shortlist
 from eligible_roles.report import page
 from eligible_roles.store import Store
@@ -71,6 +71,20 @@ def test_survivors_get_a_second_reading_and_it_wins(me: Profile) -> None:
     result = shortlist(rows, me, asker(script), progress=lambda _: None)
     assert [r.posting.uid for r in result.rows] == ["B"]
     assert [r.posting.uid for r in result.blocked] == ["A"]
+
+
+def test_a_role_read_once_is_ranked_below_and_says_so(me: Profile) -> None:
+    me = me.model_copy(update={"facts": FACTS})
+    found = {"work": "w", "requirements": []}
+    script = Script(A={"read": {}, "reread": {"degree": {"quote": "PhD only", "levels": ["phd"]}}},
+                    B={"read": {}, "match": found}, C={"read": {}, "match": found})  # fmt: skip
+    rows = [posting(uid=t, title=t, text="PhD only.") for t in "ABC"]
+    result = shortlist(rows, me, asker(script), match_top=2, progress=lambda _: None)
+    assert [(r.posting.uid, r.read_twice, bool(r.match)) for r in result.rows] == [
+        ("B", True, True),
+        ("C", False, False),
+    ]
+    assert page(result, {}, TODAY).count("Read once") == 1
 
 
 def test_an_invented_block_becomes_a_question(me: Profile) -> None:
@@ -149,6 +163,14 @@ def test_page_escapes_hostile_postings(me: Profile) -> None:
     assert "<script>alert" not in html
     assert "javascript:" not in html
     assert "<img>" not in html
+
+
+def test_packet_uses_the_second_reader(me: Profile) -> None:
+    phd = {"degree": {"quote": "PhD only", "levels": ["phd"]}}
+    script = Script(A={"read": {}, "reread": phd, "match": {"work": "w", "requirements": []},
+                       "note": {"note": "Hello.", "fact_ids": []}})  # fmt: skip
+    text = prepare(posting(title="A", text="PhD only."), me, asker(script))
+    assert "**block** degree" in text
 
 
 def test_packet_shows_questions_and_only_real_facts(me: Profile) -> None:

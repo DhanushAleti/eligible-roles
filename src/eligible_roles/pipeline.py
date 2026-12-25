@@ -25,6 +25,7 @@ class Row:
     posting: Posting
     decision: Decision
     match: Match | None = None
+    read_twice: bool = False
 
 
 @dataclass
@@ -114,12 +115,13 @@ def shortlist(
     ):
         if isinstance(again, Checked):
             row.decision = decide(row.posting, again.reading, me, again.doubts)
+            row.read_twice = True
         elif isinstance(again, OverBudget):
             progress(f"  {again}")
     result.blocked += [r for r in result.rows if r.decision.outcome is Outcome.BLOCK]
     result.rows = [r for r in result.rows if r.decision.outcome is not Outcome.BLOCK]
     if me.facts:
-        top = result.rows[:match_top]
+        top = [r for r in result.rows if r.read_twice]
         for row, matched in in_parallel(lambda r: match(r.posting, me, asker), top):
             if isinstance(matched, Match):
                 row.match = matched

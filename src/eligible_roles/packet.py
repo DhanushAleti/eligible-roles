@@ -6,9 +6,11 @@ import re
 
 from pydantic import BaseModel, ConfigDict
 
-from .llm import MATCH_MODEL, Asker, LLMError
-from .match import Match
+from .gate import decide
+from .llm import CONFIRM_MODEL, MATCH_MODEL, Asker, LLMError
+from .match import Match, match
 from .models import Decision, Outcome, Posting, Profile
+from .reader import read
 
 SYSTEM = """You draft a short note from an applicant to a hiring team.
 
@@ -42,6 +44,12 @@ def draft(posting: Posting, me: Profile, asker: Asker, model: str = MATCH_MODEL)
     if invented := _figures(note.note) - _figures(facts + posting.document()):
         raise LLMError(f"the draft has numbers from nowhere: {sorted(invented)}")
     return note
+
+
+def prepare(posting: Posting, me: Profile, asker: Asker) -> str:
+    checked = read(posting, asker, CONFIRM_MODEL)
+    decision = decide(posting, checked.reading, me, checked.doubts)
+    return render(posting, decision, match(posting, me, asker), draft(posting, me, asker), me)
 
 
 def render(posting: Posting, decision: Decision, matched: Match, note: Note, me: Profile) -> str:
