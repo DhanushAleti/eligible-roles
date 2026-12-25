@@ -56,6 +56,23 @@ def test_graduation(me: Profile, earliest: str, latest: str, want: Outcome) -> N
     assert outcome(me, Reading(graduation=claim), "graduation") is want
 
 
+@pytest.mark.parametrize(
+    ("quote", "earliest", "latest", "want"),
+    [
+        ("graduating in 2027 and early 2028", "2027-01", "2028-03", ASK),
+        ("graduating by March 2028", None, "2028-03", BLOCK),
+        ("a Spring 2027 graduate", "2027-03", "2027-06", BLOCK),
+        ("graduating from late 2028", "2028-08", None, ASK),
+        ("graduating from late 2028", "2028-09", None, BLOCK),
+    ],
+)
+def test_a_vague_graduation_date_just_missed_is_a_question(
+    me: Profile, quote: str, earliest: str, latest: str, want: Outcome
+) -> None:
+    claim = GraduationClaim(quote=quote, earliest=earliest, latest=latest)
+    assert outcome(me, Reading(graduation=claim), "graduation") is want
+
+
 @pytest.mark.parametrize(("years", "want"), [(0, PASS), (1, ASK), (2, BLOCK), (5, BLOCK)])
 def test_experience(me: Profile, years: float, want: Outcome) -> None:
     claim = ExperienceClaim(quote="q", min_years=years)

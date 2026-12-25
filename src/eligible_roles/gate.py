@@ -21,7 +21,9 @@ PASS, ASK, BLOCK = Outcome.PASS, Outcome.ASK, Outcome.BLOCK
 NEAR_EXPERIENCE_YEARS = 1
 NEAR_WEEKS = 3
 NEAR_MONTHS = 1
+NEAR_GRADUATION_MONTHS = 3  # only when the posting names a season or "early 2028", not a month
 
+_VAGUE_DATE = re.compile(r"\b(early|mid|late|spring|summer|fall|autumn|winter)\b", re.I)
 _VAGUE_FIELD = re.compile(r"\b(technical|quantitative|analytical|scientific)\b")
 _ANY_FIELD = re.compile(r"\b(any|all)\b.*\b(field|major|discipline|degree|background|subject)s?\b")
 
@@ -127,11 +129,13 @@ def decide(
         if g.earliest is None and g.latest is None:
             add("graduation", ASK, "Mentions a graduation date without a clear range", g.quote)
         else:
-            ok = (g.earliest is None or _month(g.earliest) <= mine) and (
-                g.latest is None or mine <= _month(g.latest)
-            )
+            early = _month(g.earliest) - mine if g.earliest else 0
+            late = mine - _month(g.latest) if g.latest else 0
+            missed = max(early, late)
+            near = missed <= NEAR_GRADUATION_MONTHS and _VAGUE_DATE.search(g.quote)
+            result = PASS if missed <= 0 else ASK if near else BLOCK
             span = f"{g.earliest or 'any time'} to {g.latest or 'any time'}"
-            add("graduation", PASS if ok else BLOCK, f"Wants graduation {span}", g.quote)
+            add("graduation", result, f"Wants graduation {span}", g.quote)
 
     if e := reading.experience:
         gap = e.min_years - me.experience_years
